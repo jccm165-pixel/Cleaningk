@@ -1,214 +1,946 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IE">
 <head>
+
 <!-- Google Analytics · D2Y Detailing -->
+
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P9PRKTDWB5"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag() {
+  function gtag(){
     dataLayer.push(arguments);
   }
   gtag('js', new Date());
   gtag('config', 'G-P9PRKTDWB5');
 </script>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact | Direct2You</title>
-  <link rel="stylesheet" href="style.css">
 
-  <style>
-    body {
-      display: flex;
-      flex-direction: column;
-      min-height: 100svh;
-      background: #000;
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- SEO -->
+
+<title>Contact &amp; Book Mobile Car Valeting Dublin | D2Y Detailing</title>
+
+<meta name="description" content="Contact D2Y Detailing for professional mobile car valeting and detailing in Dublin. Request a quote, ask a question or book your next car treatment online.">
+
+<link rel="canonical" href="https://d2y.ie/contact.html">
+
+<meta name="robots" content="index, follow">
+
+<!-- OPEN GRAPH -->
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IE">
+<meta property="og:site_name" content="D2Y Detailing">
+<meta property="og:title" content="Contact &amp; Booking | D2Y Detailing">
+<meta property="og:description" content="Let's talk about your car. Contact D2Y Detailing for professional mobile valeting and detailing across Dublin.">
+<meta property="og:url" content="https://d2y.ie/contact.html">
+<meta property="og:image" content="https://d2y.ie/Logo%20D2Y.jpg">
+
+<!-- STRUCTURED DATA -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "@id": "https://d2y.ie/contact.html#webpage",
+  "url": "https://d2y.ie/contact.html",
+  "name": "Contact D2Y Detailing",
+  "description": "Contact and booking information for D2Y Detailing, a professional mobile car valeting and detailing service in Dublin, Ireland.",
+  "inLanguage": "en-IE",
+  "mainEntity": {
+    "@type": "LocalBusiness",
+    "@id": "https://d2y.ie/#business",
+    "name": "D2Y Detailing",
+    "url": "https://d2y.ie/",
+    "telephone": "+353894999346",
+    "email": "D2ydetailing165@gmail.com",
+    "areaServed": {
+      "@type": "AdministrativeArea",
+      "name": "Dublin, Ireland"
     }
+  }
+}
+</script>
 
-    .page-hero {
-      flex: 1;
-      display: flex;
-      align-items: center;
-      min-height: 0;
-      padding: 130px 8% 50px;
+<link rel="stylesheet" href="style.css">
 
-      background-color: #000;
-      background-image:
-        linear-gradient(
-          90deg,
-          rgba(0, 0, 0, 0.82) 0%,
-          rgba(0, 0, 0, 0.60) 38%,
-          rgba(0, 0, 0, 0.18) 75%
-        ),
-        url("Logo D2Y.jpg");
-      background-repeat: no-repeat;
-      background-position: center, right 5% center;
-      background-size: cover, min(72vw, 950px) auto;
-    }
+<style>
 
-    .page-hero .badge {
-      margin-bottom: 14px;
-    }
+:root{
+  --green:#a6e63f;
+}
 
-    .page-hero h1 {
-      font-size: clamp(60px, 8vw, 112px);
-      line-height: 1;
-      margin-bottom: 18px;
-    }
+body{
+  display:flex;
+  flex-direction:column;
+  min-height:100svh;
+  background:#000;
+}
 
-    .page-hero p {
-      max-width: 580px;
-      margin-bottom: 24px;
-      font-size: clamp(18px, 2vw, 26px);
-      color: #fff;
-    }
+main{
+  display:flex;
+  flex-direction:column;
+  flex:1;
+  min-width:0;
+}
 
-    .contact-buttons {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      max-width: 360px;
-    }
+/* CONTACT HERO */
 
-    .contact-buttons .btn {
-      width: 100%;
-      text-align: center;
-      font-size: 18px;
-      padding: 18px 24px;
-    }
+.page-hero{
+  flex:1;
+  display:flex;
+  align-items:center;
+  min-height:0;
+  padding:130px 8% 50px;
 
-    .contact-details {
-      padding: 24px 8%;
-    }
+  background-color:#000;
 
-    .contact-details .grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(0,0,0,.82) 0%,
+      rgba(0,0,0,.60) 38%,
+      rgba(0,0,0,.18) 75%
+    ),
+    url("Logo D2Y.jpg");
 
-    .contact-details .card {
-      padding: 30px;
-    }
+  background-repeat:no-repeat;
 
-    .contact-details h3 {
-      margin-bottom: 12px;
-      font-size: 30px;
-    }
+  background-position:center,right 5% center;
 
-    .contact-details p {
-      font-size: 22px;
-      line-height: 1.5;
-    }
+  background-size:cover,min(72vw,950px) auto;
+}
 
-    footer {
-      margin-top: 0;
-      padding: 18px 8%;
-    }
+.page-hero .badge{
+  margin-bottom:14px;
+}
 
-    @media (max-width: 768px) {
-      .page-hero {
-        flex: none;
-        padding: 160px 6% 36px;
-        background-image:
-          linear-gradient(
-            rgba(0, 0, 0, 0.58),
-            rgba(0, 0, 0, 0.56)
-          ),
-          url("Logo D2Y.jpg");
-        background-position: center, center 62%;
-        background-size: cover, 96% auto;
-      }
+.page-hero h1{
+  font-size:clamp(60px,8vw,112px);
+  line-height:1;
+  margin-bottom:18px;
+}
 
-      .page-hero h1 {
-        font-size: clamp(46px, 12vw, 72px);
-      }
+.page-hero h1 span{
+  color:var(--green);
+}
 
-      .page-hero p {
-        font-size: 18px;
-      }
+.page-hero p{
+  max-width:580px;
+  margin-bottom:24px;
+  font-size:clamp(18px,2vw,26px);
+  color:#fff;
+}
 
-      .contact-buttons {
-        max-width: 320px;
-      }
+/* CONTACT BUTTONS */
 
-      .contact-details {
-        padding: 12px 6% 24px;
-      }
+.contact-buttons{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  max-width:360px;
+}
 
-      .contact-details .grid {
-        grid-template-columns: 1fr;
-        gap: 16px;
-      }
+.contact-buttons .btn{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  box-sizing:border-box;
+  width:100%;
+  text-align:center;
+  font-size:18px;
+  padding:18px 24px;
+  background:var(--green);
+  color:#080808;
+  border:1px solid var(--green);
+  border-radius:10px;
+  font-weight:800;
+  text-decoration:none;
+  transition:background .25s,transform .25s;
+}
 
-      .contact-details .card {
-        padding: 20px;
-      }
+.contact-buttons .btn:hover{
+  background:#fff;
+  color:#080808;
+  transform:translateY(-3px);
+}
 
-      .contact-details h3 {
-        font-size: 24px;
-      }
+.contact-buttons .btn svg{
+  width:21px;
+  height:21px;
+  flex-shrink:0;
+  fill:currentColor;
+}
 
-      .contact-details p {
-        font-size: 17px;
-      }
+.contact-buttons .contact-outline{
+  background:rgba(0,0,0,.65);
+  color:#fff;
+  border:1px solid var(--green);
+  box-shadow:none;
+}
 
-      footer {
-        padding: 24px 6%;
-      }
-    }
-  </style>
+.contact-buttons .contact-outline:hover{
+  background:var(--green);
+  color:#080808;
+}
+
+.contact-buttons .btn:focus-visible{
+  outline:3px solid white;
+  outline-offset:4px;
+}
+
+/* CONTACT DETAILS */
+
+.contact-details{
+  padding:24px 8% 35px;
+}
+
+.contact-details .grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:20px;
+}
+
+.contact-details .card{
+  padding:30px;
+}
+
+.contact-details h2{
+  margin-bottom:12px;
+  font-size:30px;
+  color:var(--green);
+}
+
+.contact-details p{
+  font-size:22px;
+  line-height:1.5;
+  color:#e6e6e6;
+}
+
+.contact-details a{
+  color:var(--green);
+  text-decoration:none;
+}
+
+.contact-details a:hover{
+  text-decoration:underline;
+}
+
+.contact-details .email-address{
+  overflow-wrap:anywhere;
+  font-size:clamp(15px,2vw,22px);
+}
+
+/* FOOTER */
+
+footer{
+  background:#080808;
+  border-top:1px solid rgba(166,230,63,.2);
+  margin-top:0;
+  text-align:center;
+  padding:35px 75px 90px;
+}
+
+footer .brand{
+  font-size:26px;
+  margin-bottom:12px;
+}
+
+footer p{
+  color:#aaa;
+  font-size:12px;
+  line-height:1.7;
+  margin:0 auto;
+}
+
+/* WHATSAPP FLOATING WIDGET */
+
+.d2y-whatsapp-widget{
+  position:fixed;
+  right:24px;
+  bottom:calc(24px + env(safe-area-inset-bottom,0px));
+  z-index:10000;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  pointer-events:none;
+}
+
+.d2y-whatsapp-button{
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:60px;
+  height:60px;
+  flex-shrink:0;
+  border-radius:50%;
+  background:#25D366;
+  color:#fff;
+  text-decoration:none;
+  box-shadow:0 4px 18px rgba(37,211,102,.35);
+  animation:d2yWhatsappPulse 9s infinite;
+  transition:transform .25s,background .25s;
+  pointer-events:auto;
+}
+
+.d2y-whatsapp-button svg{
+  width:33px;
+  height:33px;
+  fill:currentColor;
+}
+
+.d2y-whatsapp-button:hover{
+  background:#20ba59;
+  transform:translateY(-3px) scale(1.06);
+  animation:none;
+}
+
+.d2y-whatsapp-button:focus-visible{
+  outline:3px solid #fff;
+  outline-offset:4px;
+}
+
+/* WHATSAPP ANIMATION */
+
+@keyframes d2yWhatsappPulse{
+
+  0%,75%,100%{
+    box-shadow:0 4px 18px rgba(37,211,102,.35);
+  }
+
+  82%{
+    box-shadow:
+      0 4px 18px rgba(37,211,102,.35),
+      0 0 0 7px rgba(37,211,102,.18);
+  }
+
+  90%{
+    box-shadow:
+      0 4px 18px rgba(37,211,102,.35),
+      0 0 0 14px rgba(37,211,102,0);
+  }
+
+}
+
+/* WHATSAPP MESSAGE */
+
+.d2y-whatsapp-message{
+  position:relative;
+  background:#fff;
+  color:#171717;
+  border-radius:10px;
+  padding:11px 15px;
+  font-size:13px;
+  line-height:1.45;
+  box-shadow:0 4px 20px rgba(0,0,0,.25);
+  opacity:0;
+  visibility:hidden;
+  transform:translateX(10px);
+  transition:
+    opacity .35s,
+    transform .35s,
+    visibility .35s;
+  pointer-events:none;
+}
+
+.d2y-whatsapp-message::after{
+  content:"";
+  position:absolute;
+  right:-6px;
+  top:50%;
+  transform:translateY(-50%) rotate(45deg);
+  width:12px;
+  height:12px;
+  background:#fff;
+}
+
+.d2y-whatsapp-message strong{
+  display:block;
+  color:#171717;
+  font-size:13px;
+  font-weight:800;
+}
+
+.d2y-whatsapp-message span{
+  display:block;
+  color:#555;
+  font-size:12px;
+}
+
+.d2y-whatsapp-message.show{
+  opacity:1;
+  visibility:visible;
+  transform:translateX(0);
+}
+
+/* MOBILE VERSION */
+
+@media(max-width:768px){
+
+  .page-hero{
+    flex:none;
+    padding:160px 6% 36px;
+
+    background-image:
+      linear-gradient(
+        rgba(0,0,0,.58),
+        rgba(0,0,0,.56)
+      ),
+      url("Logo D2Y.jpg");
+
+    background-position:center,center 62%;
+
+    background-size:cover,96% auto;
+  }
+
+  .page-hero h1{
+    font-size:clamp(46px,12vw,72px);
+  }
+
+  .page-hero p{
+    font-size:18px;
+  }
+
+  .contact-buttons{
+    width:100%;
+    max-width:320px;
+  }
+
+  .contact-buttons .btn{
+    font-size:16px;
+    padding:17px 20px;
+  }
+
+  .contact-details{
+    padding:12px 6% 30px;
+  }
+
+  .contact-details .grid{
+    grid-template-columns:1fr;
+    gap:16px;
+  }
+
+  .contact-details .card{
+    padding:20px;
+  }
+
+  .contact-details h2{
+    font-size:24px;
+  }
+
+  .contact-details p{
+    font-size:17px;
+  }
+
+  .contact-details .email-address{
+    font-size:16px;
+  }
+
+  /* WHATSAPP MOBILE */
+
+  .d2y-whatsapp-widget{
+    right:16px;
+    bottom:calc(18px + env(safe-area-inset-bottom,0px));
+    gap:10px;
+  }
+
+  .d2y-whatsapp-button{
+    width:50px;
+    height:50px;
+  }
+
+  .d2y-whatsapp-button svg{
+    width:28px;
+    height:28px;
+  }
+
+  .d2y-whatsapp-message{
+    padding:9px 12px;
+  }
+
+  .d2y-whatsapp-message strong{
+    font-size:12px;
+  }
+
+  .d2y-whatsapp-message span{
+    font-size:11px;
+  }
+
+  footer{
+    padding:28px 65px 85px;
+  }
+
+  footer .brand{
+    font-size:23px;
+  }
+
+  footer p{
+    font-size:11px;
+  }
+
+}
+
+/* ACCESSIBILITY */
+
+@media(prefers-reduced-motion:reduce){
+
+  .d2y-whatsapp-button{
+    animation:none;
+    transition:none;
+  }
+
+  .d2y-whatsapp-message,
+  .contact-buttons .btn{
+    transition:none;
+  }
+
+}
+
+</style>
 </head>
 
 <body>
-  <header>
-    <a class="brand" href="index.html">Direct<span>2</span>You</a>
 
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="services.html">Services</a>
-      <a href="gift-cards.html">Gift Cards</a>
-      <a href="about.html">Our Story</a>
-      <a href="why.html">Why Us</a>
-      <a href="gallery.html">Explore</a>
-      <a class="active" aria-current="page" href="contact.html">Contact</a>
-    </nav>
-  </header>
+<!-- HEADER -->
 
-  <section class="page-hero">
-    <div>
-      <div class="badge">Contact &amp; Booking</div>
+<header>
 
-      <h1>Let’s <span>Talk</span></h1>
+  <a class="brand" href="index.html">
 
-      <p>Have a question or want to book? Send me a message.</p>
+    Direct<span>2</span>You
 
-      <div class="contact-buttons">
-<a class="btn" href="https://wa.me/353894999346?text=Hi%2C%20I%E2%80%99m%20interested%20in%20your%20services">
-          Message me on WhatsApp
+  </a>
+
+  <nav aria-label="Main navigation">
+
+    <a href="index.html">Home</a>
+
+    <a href="services.html">Services</a>
+
+    <a href="gift-cards.html">Gift Cards</a>
+
+    <a href="about.html">Our Story</a>
+
+    <a href="why.html">Why Us</a>
+
+    <a href="gallery.html">Explore</a>
+
+    <a
+      class="active"
+      aria-current="page"
+      href="contact.html">
+
+      Contact
+
+    </a>
+
+  </nav>
+
+</header>
+
+<main>
+
+<!-- CONTACT HERO -->
+
+<section class="page-hero">
+
+  <div>
+
+    <div class="badge">
+
+      Contact &amp; Booking
+
+    </div>
+
+    <h1>
+
+      Let’s <span>Talk</span>
+
+    </h1>
+
+    <p>
+
+      Have a question, need a quote or ready to book?
+      We’d love to hear from you.
+
+    </p>
+
+    <div class="contact-buttons">
+
+      <!-- MAIN WHATSAPP BUTTON -->
+
+      <a
+        class="btn"
+        id="contact-whatsapp-button"
+        href="https://wa.me/353894999346?text=Hi%21%20I%27m%20interested%20in%20booking%20a%20car%20valeting%20or%20detailing%20service%20with%20D2Y%20Detailing."
+        target="_blank"
+        rel="noopener noreferrer">
+
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.447-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.075-.149-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51-.173-.008-.372-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.693.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.414-.074-.124-.272-.198-.57-.347M12.05 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.255c.001-5.45 4.436-9.884 9.888-9.884a9.82 9.82 0 0 1 7.021 2.91 9.825 9.825 0 0 1 2.893 7.025c-.003 5.45-4.437 9.884-9.888 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.688 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.485-8.413z"/>
+
+        </svg>
+
+        Message Us on WhatsApp
+
+      </a>
+
+      <!-- EMAIL BUTTON -->
+
+      <a
+        class="btn"
+        id="contact-email-button"
+        href="mailto:D2ydetailing165@gmail.com?subject=D2Y%20Detailing%20Enquiry">
+
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+
+          <path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/>
+
+        </svg>
+
+        Email Us
+
+      </a>
+
+      <!-- ONLINE BOOKING -->
+
+      <a
+        class="btn contact-outline"
+        id="contact-booking-button"
+        href="services.html">
+
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+
+          <path d="M19 3h-1V1h-2v2H8V1H6v2H5a3 3 0 0 0-3 3v15a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a3 3 0 0 0-3-3Zm1 18H4V9h16v12ZM4 7V6a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v1H4Z"/>
+
+        </svg>
+
+        View Services &amp; Book Online
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CONTACT INFORMATION -->
+
+<section class="contact-details"
+         aria-label="Contact and booking information">
+
+  <div class="grid">
+
+    <!-- SERVICE AREA -->
+
+    <div class="card">
+
+      <h2>Service Area</h2>
+
+      <p>
+
+        Professional mobile car valeting and detailing across Dublin and nearby areas.
+
+        At your home or a suitable workplace location.
+
+      </p>
+
+    </div>
+
+    <!-- BOOKING INFORMATION -->
+
+    <div class="card">
+
+      <h2>Booking Information</h2>
+
+      <p>
+
+        A €20 deposit secures your appointment and is deducted from the final price.
+
+        Prices may vary depending on vehicle size and condition.
+
+      </p>
+
+    </div>
+
+    <!-- PHONE -->
+
+    <div class="card">
+
+      <h2>Phone &amp; WhatsApp</h2>
+
+      <p>
+
+        <a
+          id="contact-phone-link"
+          href="tel:+353894999346">
+
+          +353 89 499 9346
+
         </a>
 
-        <a class="btn" href="mailto:D2ydetailing165@gmail.com">
-          Email me
+      </p>
+
+    </div>
+
+    <!-- EMAIL -->
+
+    <div class="card">
+
+      <h2>Email</h2>
+
+      <p>
+
+        <a
+          class="email-address"
+          id="contact-email-link"
+          href="mailto:D2ydetailing165@gmail.com?subject=D2Y%20Detailing%20Enquiry">
+
+          D2ydetailing165@gmail.com
+
         </a>
-      </div>
+
+      </p>
+
     </div>
-  </section>
 
-  <section class="contact-details">
-    <div class="grid">
-      <div class="card">
-        <h3>Location</h3>
-        <p>Mobile service across Dublin and nearby areas.</p>
-      </div>
+  </div>
 
-      <div class="card">
-        <h3>Booking Note</h3>
-        <p>Prices may vary depending on vehicle size and condition.</p>
-      </div>
-    </div>
-  </section>
+</section>
 
-  <footer>
-    <div class="brand">Direct<span>2</span>You</div>
-    <p>© 2026 Direct2You Mobile Valeting &amp; Detailing. Dublin, Ireland.</p>
-  </footer>
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <div class="brand">
+
+    Direct<span>2</span>You
+
+  </div>
+
+  <p>
+
+    © 2026 D2Y Detailing. All rights reserved.<br>
+
+    Mobile Valeting &amp; Detailing · Dublin, Ireland.
+
+  </p>
+
+</footer>
+
+<!-- WHATSAPP FLOATING WIDGET -->
+
+<div class="d2y-whatsapp-widget">
+
+  <div
+    class="d2y-whatsapp-message"
+    id="whatsapp-message"
+    aria-hidden="true">
+
+    <strong>Hi there! 👋</strong>
+
+    <span>How can we help?</span>
+
+  </div>
+
+  <a
+    class="d2y-whatsapp-button"
+    id="whatsapp-button"
+    href="https://wa.me/353894999346?text=Hi%21%20I%27m%20interested%20in%20booking%20a%20car%20valeting%20or%20detailing%20service%20with%20D2Y%20Detailing."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with D2Y Detailing on WhatsApp">
+
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.447-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.075-.149-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51-.173-.008-.372-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.693.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.414-.074-.124-.272-.198-.57-.347M12.05 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.255c.001-5.45 4.436-9.884 9.888-9.884a9.82 9.82 0 0 1 7.021 2.91 9.825 9.825 0 0 1 2.893 7.025c-.003 5.45-4.437 9.884-9.888 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.688 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.485-8.413z"/>
+
+    </svg>
+
+  </a>
+
+</div>
+
+<script>
+(() => {
+
+"use strict";
+
+/* GOOGLE ANALYTICS */
+
+function track(name,parameters={}){
+
+  if(typeof gtag==="function"){
+
+    gtag("event",name,{
+      page_section:"contact",
+      ...parameters
+    });
+
+  }
+
+}
+
+/* WHATSAPP GREETING */
+
+const whatsappMessage =
+  document.getElementById("whatsapp-message");
+
+const whatsappButton =
+  document.getElementById("whatsapp-button");
+
+let whatsappMessageTimer;
+let whatsappInitialTimer;
+
+function showWhatsappMessage(){
+
+  clearTimeout(whatsappMessageTimer);
+
+  whatsappMessage.classList.add("show");
+
+  whatsappMessageTimer=setTimeout(()=>{
+
+    whatsappMessage.classList.remove("show");
+
+  },6000);
+
+}
+
+/* INITIAL MESSAGE */
+
+window.addEventListener("load",()=>{
+
+  whatsappInitialTimer =
+    setTimeout(showWhatsappMessage,3000);
+
+});
+
+/* HOVER AND KEYBOARD FOCUS */
+
+whatsappButton.addEventListener(
+  "mouseenter",
+  showWhatsappMessage
+);
+
+whatsappButton.addEventListener(
+  "focus",
+  showWhatsappMessage
+);
+
+/* FLOATING WHATSAPP TRACKING */
+
+whatsappButton.addEventListener("click",()=>{
+
+  clearTimeout(whatsappInitialTimer);
+
+  clearTimeout(whatsappMessageTimer);
+
+  whatsappMessage.classList.remove("show");
+
+  track("whatsapp_click",{
+
+    event_category:"contact",
+
+    event_label:"contact_floating_button",
+
+    contact_method:"whatsapp"
+
+  });
+
+});
+
+/* MAIN WHATSAPP BUTTON */
+
+document.getElementById("contact-whatsapp-button")
+  .addEventListener("click",()=>{
+
+    track("whatsapp_click",{
+
+      event_category:"contact",
+
+      event_label:"contact_main_button",
+
+      contact_method:"whatsapp"
+
+    });
+
+  });
+
+/* EMAIL BUTTON */
+
+document.getElementById("contact-email-button")
+  .addEventListener("click",()=>{
+
+    track("email_click",{
+
+      event_category:"contact",
+
+      event_label:"contact_main_button",
+
+      contact_method:"email"
+
+    });
+
+  });
+
+/* EMAIL ADDRESS LINK */
+
+document.getElementById("contact-email-link")
+  .addEventListener("click",()=>{
+
+    track("email_click",{
+
+      event_category:"contact",
+
+      event_label:"contact_details",
+
+      contact_method:"email"
+
+    });
+
+  });
+
+/* PHONE TRACKING */
+
+document.getElementById("contact-phone-link")
+  .addEventListener("click",()=>{
+
+    track("phone_click",{
+
+      event_category:"contact",
+
+      event_label:"contact_details",
+
+      contact_method:"phone"
+
+    });
+
+  });
+
+/* SERVICES AND BOOKING CTA */
+
+document.getElementById("contact-booking-button")
+  .addEventListener("click",()=>{
+
+    track("services_click",{
+
+      event_category:"navigation",
+
+      event_label:"contact_booking_button"
+
+    });
+
+  });
+
+})();
+</script>
+
 </body>
 </html>
