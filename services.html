@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
 <!-- Google Analytics · D2Y Detailing -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P9PRKTDWB5"></script>
 <script>
@@ -11,558 +12,1258 @@
   gtag('js', new Date());
   gtag('config', 'G-P9PRKTDWB5');
 </script>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Services | D2Y Detailing</title>
-  <link rel="stylesheet" href="style.css">
 
-  <style>
-    .services-page {
-      background: #080c0f;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    .services-page header {
-      position: sticky;
-      background: #080c0f;
-      backdrop-filter: none;
-      border-bottom: 1px solid #263039;
-    }
+<!-- SEO -->
 
-    .services-page .brand {
-      font-size: 25px;
-    }
+<title>Mobile Car Valeting Dublin – Services &amp; Prices | D2Y Detailing</title>
 
-    /* Main navigation */
-    .services-page header nav {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: center;
-      gap: 18px;
-    }
+<meta name="description" content="Mobile car valeting in Dublin from €70. Explore full valets, premium detailing, paint correction and ceramic coating. View prices and book online.">
 
-    .services-page header nav .nav-pair {
-      display: inline-flex;
-      flex: 0 0 auto;
-      align-items: center;
-      gap: inherit;
-    }
+<link rel="canonical" href="https://d2y.ie/services.html">
+<meta name="robots" content="index, follow">
 
-    .services-page header nav a {
-      display: inline-block;
-      box-sizing: border-box;
-      padding: 8px 12px;
-      border: 1px solid rgba(166, 230, 63, 0.25);
-      border-radius: 20px;
-      background: rgba(0, 0, 0, 0.35);
-      color: #fff;
-      font-family: Arial, sans-serif;
-      font-size: 12px;
-      font-weight: 800;
-      line-height: 1.25;
-      letter-spacing: 1px;
-      text-decoration: none;
-      text-transform: uppercase;
-      white-space: nowrap;
-    }
+<!-- OPEN GRAPH -->
 
-    .services-page header nav a[aria-current="page"],
-    .services-page header nav a:hover {
-      border-color: #a6e63f;
-      background: #a6e63f;
-      color: #080c0f;
-      box-shadow: 0 0 10px rgba(166, 230, 63, 0.38);
-    }
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IE">
+<meta property="og:site_name" content="D2Y Detailing">
+<meta property="og:title" content="Mobile Car Valeting Dublin – Services &amp; Prices">
+<meta property="og:description" content="Explore our mobile car valeting and detailing packages across Dublin. Professional car care delivered to your doorstep.">
+<meta property="og:url" content="https://d2y.ie/services.html">
+<meta property="og:image" content="https://d2y.ie/Espuma.PNG">
 
-    .services-page main {
-      max-width: 1200px;
-      margin: auto;
-    }
+<!-- STRUCTURED DATA -->
 
-    .services-page .page-hero {
-      min-height: 0;
-      padding: 48px 6%;
-      background:
-        linear-gradient(90deg, rgba(0,0,0,.65), rgba(0,0,0,.30)),
-        url("Espuma.PNG") center/cover no-repeat;
-    }
-
-    .services-page .badge {
-      margin-bottom: 16px;
-      letter-spacing: 1px;
-    }
-
-    .services-page .page-hero h1 {
-      font-size: clamp(36px, 6vw, 64px);
-      margin-bottom: 18px;
-    }
-
-    .services-page .page-hero h1 span {
-      text-shadow: none;
-    }
-
-    .services-page .page-hero p {
-      margin: 0;
-      line-height: 1.6;
-      font-size: 16px;
-      font-weight: 700;
-      color: #ffffff;
-    }
-
-    .services-page .services-section {
-      padding: 28px 6% 40px;
-    }
-
-    .services-page .services-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 22px;
-    }
-
-    .services-page .service-card {
-      display: flex;
-      flex-direction: column;
-      background: #10171d;
-      border: 1px solid #2c3943;
-      border-radius: 12px;
-      padding: 28px;
-    }
-
-    .services-page .service-card h2 {
-      color: var(--green);
-      font-size: 25px;
-      text-transform: uppercase;
-      margin-bottom: 8px;
-    }
-
-    .services-page .duration {
-      color: #ccd3da;
-      font-size: 14px;
-      margin-bottom: 14px;
-    }
-
-    .services-page .description {
-      line-height: 1.6;
-      color: #ffffff;
-      font-weight: 700;
-      margin-bottom: 20px;
-    }
-
-    .services-page .service-list {
-      list-style: none;
-      margin-bottom: 20px;
-    }
-
-    .services-page .service-list li {
-      position: relative;
-      padding-left: 24px;
-      margin-bottom: 10px;
-      color: #d7dce1;
-      line-height: 1.5;
-    }
-
-    .services-page .service-list li::before {
-      content: "✓";
-      position: absolute;
-      left: 0;
-      color: var(--green);
-      font-weight: bold;
-    }
-
-    .services-page .service-bottom {
-      margin-top: auto;
-    }
-
-    .services-page .price {
-      font-size: 26px;
-      margin: 4px 0 18px;
-    }
-
-    .services-page .book-button {
-      display: inline-block;
-      background: var(--green);
-      color: #080c0f;
-      padding: 13px 22px;
-      border-radius: 8px;
-      text-decoration: none;
-      text-transform: uppercase;
-      font-weight: bold;
-      font-size: 14px;
-    }
-
-    .services-page .book-button:hover {
-      background: #b8f25a;
-    }
-
-    .services-page a:focus-visible,
-    .services-page summary:focus-visible {
-      outline: 2px solid #fff;
-      outline-offset: 5px;
-    }
-
-    .services-page .service-details {
-      margin-top: 18px;
-    }
-
-    .services-page .service-details summary {
-      color: var(--green);
-      cursor: pointer;
-      width: fit-content;
-      padding: 4px 0;
-    }
-
-    .services-page .service-details[open] summary {
-      margin-bottom: 14px;
-    }
-
-    .services-page .service-details .service-list {
-      margin-bottom: 0;
-    }
-
-    .services-page .detail-note {
-      color: #bbc4cd;
-      font-size: 14px;
-      line-height: 1.6;
-      margin-top: 12px;
-    }
-
-    .services-page .ceramic-card {
-      grid-column: 1 / -1;
-    }
-
-    .services-page .extras {
-      margin-top: 22px;
-      padding: 26px;
-      background: #10171d;
-      border: 1px solid #2c3943;
-      border-radius: 12px;
-    }
-
-    .services-page .extras h2 {
-      color: var(--green);
-      font-size: 24px;
-      text-transform: uppercase;
-      margin-bottom: 20px;
-    }
-
-    .services-page .extras-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 0 28px;
-    }
-
-    .services-page .extra-item {
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      border-bottom: 1px solid #2c3943;
-      padding: 14px 0;
-      line-height: 1.5;
-    }
-
-    .services-page .extra-item strong {
-      white-space: nowrap;
-    }
-
-    .services-page .booking-notes {
-      margin-top: 24px;
-      color: #cbd2d9;
-      font-size: 14px;
-      line-height: 1.7;
-    }
-
-    .services-page .booking-notes p {
-      margin-bottom: 8px;
-    }
-
-    .services-page footer {
-      padding-bottom: 90px;
-    }
-
-    .services-page .whatsapp-float {
-      box-shadow: none;
-      font-size: 14px;
-      padding: 12px 16px;
-    }
-
-    @media (max-width: 768px) {
-      .services-page .brand {
-        font-size: 23px;
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "OfferCatalog",
+  "name": "D2Y Detailing Services and Prices",
+  "url": "https://d2y.ie/services.html",
+  "itemListElement": [
+    {
+      "@type": "Offer",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": 70,
+        "priceCurrency": "EUR"
+      },
+      "url": "https://calendly.com/jccm165/30min",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Mini Valet",
+        "serviceType": "Mobile Car Valeting",
+        "areaServed": "Dublin, Ireland",
+        "provider": {
+          "@id": "https://d2y.ie/#business"
+        }
       }
-
-      .services-page header nav {
-        gap: 6px;
+    },
+    {
+      "@type": "Offer",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": 130,
+        "priceCurrency": "EUR"
+      },
+      "url": "https://calendly.com/jccm165/new-meeting",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Full Valet",
+        "serviceType": "Full Car Valeting",
+        "areaServed": "Dublin, Ireland",
+        "provider": {
+          "@id": "https://d2y.ie/#business"
+        }
       }
-
-      .services-page header nav a {
-        padding: 7px 9px;
-        font-size: 10px;
+    },
+    {
+      "@type": "Offer",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": 180,
+        "priceCurrency": "EUR"
+      },
+      "url": "https://calendly.com/jccm165/premium-detail",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Premium Detail",
+        "serviceType": "Mobile Car Detailing",
+        "areaServed": "Dublin, Ireland",
+        "provider": {
+          "@id": "https://d2y.ie/#business"
+        }
       }
-
-      .services-page .page-hero {
-        padding: 36px 6%;
+    },
+    {
+      "@type": "Offer",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": 250,
+        "priceCurrency": "EUR"
+      },
+      "url": "https://calendly.com/jccm165/one-step-correction",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "One Step Correction",
+        "serviceType": "Paint Correction",
+        "areaServed": "Dublin, Ireland",
+        "provider": {
+          "@id": "https://d2y.ie/#business"
+        }
       }
-
-      .services-page .services-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .services-page .ceramic-card {
-        grid-column: auto;
-      }
-
-      .services-page .service-card {
-        padding: 24px;
-      }
-
-      .services-page .service-card h2 {
-        font-size: 23px;
-      }
-
-      .services-page .extras-grid {
-        grid-template-columns: 1fr;
+    },
+    {
+      "@type": "Offer",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": 300,
+        "priceCurrency": "EUR"
+      },
+      "url": "https://calendly.com/jccm165/ceramic-coating",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Ceramic Coating",
+        "serviceType": "Ceramic Paint Protection",
+        "areaServed": "Dublin, Ireland",
+        "provider": {
+          "@id": "https://d2y.ie/#business"
+        }
       }
     }
-  </style>
+  ]
+}
+</script>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.services-page {
+  background:#080c0f;
+}
+
+.services-page header {
+  position:sticky;
+  background:#080c0f;
+  backdrop-filter:none;
+  border-bottom:1px solid #263039;
+}
+
+.services-page .brand {
+  font-size:25px;
+}
+
+/* NAVIGATION */
+
+.services-page header nav {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:center;
+  gap:18px;
+}
+
+.services-page header nav .nav-pair {
+  display:inline-flex;
+  flex:0 0 auto;
+  align-items:center;
+  gap:inherit;
+}
+
+.services-page header nav a {
+  display:inline-block;
+  box-sizing:border-box;
+  padding:8px 12px;
+  border:1px solid rgba(166,230,63,.25);
+  border-radius:20px;
+  background:rgba(0,0,0,.35);
+  color:#fff;
+  font-family:Arial,sans-serif;
+  font-size:12px;
+  font-weight:800;
+  line-height:1.25;
+  letter-spacing:1px;
+  text-decoration:none;
+  text-transform:uppercase;
+  white-space:nowrap;
+}
+
+.services-page header nav a[aria-current="page"],
+.services-page header nav a:hover {
+  border-color:#a6e63f;
+  background:#a6e63f;
+  color:#080c0f;
+  box-shadow:0 0 10px rgba(166,230,63,.38);
+}
+
+.services-page main {
+  max-width:1200px;
+  margin:auto;
+}
+
+/* PAGE HERO */
+
+.services-page .page-hero {
+  min-height:0;
+  padding:48px 6%;
+  background:
+    linear-gradient(90deg,rgba(0,0,0,.65),rgba(0,0,0,.30)),
+    url("Espuma.PNG") center/cover no-repeat;
+}
+
+.services-page .badge {
+  margin-bottom:16px;
+  letter-spacing:1px;
+}
+
+.services-page .page-hero h1 {
+  font-size:clamp(32px,5vw,58px);
+  margin-bottom:18px;
+}
+
+.services-page .page-hero h1 span {
+  text-shadow:none;
+}
+
+.services-page .page-hero p {
+  margin:0;
+  line-height:1.6;
+  font-size:16px;
+  font-weight:700;
+  color:#fff;
+}
+
+/* SERVICE CARDS */
+
+.services-page .services-section {
+  padding:28px 6% 40px;
+}
+
+.services-page .services-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:22px;
+}
+
+.services-page .service-card {
+  display:flex;
+  flex-direction:column;
+  background:#10171d;
+  border:1px solid #2c3943;
+  border-radius:12px;
+  padding:28px;
+}
+
+.services-page .service-card h2 {
+  color:var(--green);
+  font-size:25px;
+  text-transform:uppercase;
+  margin-bottom:8px;
+}
+
+.services-page .duration {
+  color:#ccd3da;
+  font-size:14px;
+  margin-bottom:14px;
+}
+
+.services-page .description {
+  line-height:1.6;
+  color:#fff;
+  font-weight:700;
+  margin-bottom:20px;
+}
+
+.services-page .service-list {
+  list-style:none;
+  margin-bottom:20px;
+}
+
+.services-page .service-list li {
+  position:relative;
+  padding-left:24px;
+  margin-bottom:10px;
+  color:#d7dce1;
+  line-height:1.5;
+}
+
+.services-page .service-list li::before {
+  content:"✓";
+  position:absolute;
+  left:0;
+  color:var(--green);
+  font-weight:bold;
+}
+
+.services-page .service-bottom {
+  margin-top:auto;
+}
+
+.services-page .price {
+  font-size:26px;
+  margin:4px 0 18px;
+}
+
+.services-page .book-button {
+  display:inline-block;
+  background:var(--green);
+  color:#080c0f;
+  padding:13px 22px;
+  border-radius:8px;
+  text-decoration:none;
+  text-transform:uppercase;
+  font-weight:bold;
+  font-size:14px;
+}
+
+.services-page .book-button:hover {
+  background:#b8f25a;
+}
+
+.services-page a:focus-visible,
+.services-page summary:focus-visible {
+  outline:2px solid #fff;
+  outline-offset:5px;
+}
+
+.services-page .service-details {
+  margin-top:18px;
+}
+
+.services-page .service-details summary {
+  color:var(--green);
+  cursor:pointer;
+  width:fit-content;
+  padding:4px 0;
+}
+
+.services-page .service-details[open] summary {
+  margin-bottom:14px;
+}
+
+.services-page .service-details .service-list {
+  margin-bottom:0;
+}
+
+.services-page .detail-note {
+  color:#bbc4cd;
+  font-size:14px;
+  line-height:1.6;
+  margin-top:12px;
+}
+
+.services-page .ceramic-card {
+  grid-column:1 / -1;
+}
+
+/* EXTRAS */
+
+.services-page .extras {
+  margin-top:22px;
+  padding:26px;
+  background:#10171d;
+  border:1px solid #2c3943;
+  border-radius:12px;
+}
+
+.services-page .extras h2 {
+  color:var(--green);
+  font-size:24px;
+  text-transform:uppercase;
+  margin-bottom:20px;
+}
+
+.services-page .extras-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:0 28px;
+}
+
+.services-page .extra-item {
+  display:flex;
+  justify-content:space-between;
+  gap:16px;
+  border-bottom:1px solid #2c3943;
+  padding:14px 0;
+  line-height:1.5;
+}
+
+.services-page .extra-item strong {
+  white-space:nowrap;
+}
+
+.services-page .booking-notes {
+  margin-top:24px;
+  color:#cbd2d9;
+  font-size:14px;
+  line-height:1.7;
+}
+
+.services-page .booking-notes p {
+  margin-bottom:8px;
+}
+
+/* FAQ */
+
+.services-page .faq-section {
+  margin-top:35px;
+  padding:26px;
+  background:#10171d;
+  border:1px solid #2c3943;
+  border-radius:12px;
+}
+
+.services-page .faq-section h2 {
+  color:var(--green);
+  font-size:24px;
+  margin-bottom:20px;
+}
+
+.services-page .faq-section details {
+  padding:16px 0;
+  border-bottom:1px solid #2c3943;
+}
+
+.services-page .faq-section details:last-child {
+  border-bottom:none;
+}
+
+.services-page .faq-section summary {
+  cursor:pointer;
+  font-size:15px;
+  font-weight:700;
+  color:#fff;
+  line-height:1.5;
+}
+
+.services-page .faq-section details p {
+  color:#cbd2d9;
+  font-size:14px;
+  line-height:1.7;
+  margin-top:12px;
+}
+
+.services-page .faq-section a {
+  color:var(--green);
+}
+
+/* QUOTE SECTION */
+
+.services-page .quote-section {
+  text-align:center;
+  margin-top:30px;
+  padding:30px 20px;
+  background:#10171d;
+  border:1px solid rgba(166,230,63,.35);
+  border-radius:12px;
+}
+
+.services-page .quote-section h2 {
+  color:#fff;
+  font-size:23px;
+  margin-bottom:14px;
+}
+
+.services-page .quote-section p {
+  color:#cbd2d9;
+  line-height:1.7;
+  margin-bottom:20px;
+}
+
+/* FOOTER */
+
+.services-page footer {
+  background:#080c0f;
+  border-top:1px solid rgba(166,230,63,.2);
+  text-align:center;
+  padding:35px 75px 90px;
+}
+
+.services-page footer .brand {
+  margin-bottom:12px;
+}
+
+.services-page footer p {
+  color:#aaa;
+  font-size:12px;
+  line-height:1.7;
+}
+
+/* WHATSAPP WIDGET */
+
+.services-page .d2y-whatsapp-widget {
+  position:fixed;
+  right:24px;
+  bottom:calc(24px + env(safe-area-inset-bottom,0px));
+  z-index:10000;
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.services-page .d2y-whatsapp-button {
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:60px;
+  height:60px;
+  flex-shrink:0;
+  border-radius:50%;
+  background:#25D366;
+  color:#fff;
+  text-decoration:none;
+  box-shadow:0 4px 18px rgba(37,211,102,.35);
+  animation:d2yWhatsappPulse 9s infinite;
+  transition:transform .25s,background .25s;
+}
+
+.services-page .d2y-whatsapp-button svg {
+  width:33px;
+  height:33px;
+  fill:currentColor;
+}
+
+.services-page .d2y-whatsapp-button:hover {
+  background:#20ba59;
+  transform:translateY(-3px) scale(1.06);
+  animation:none;
+}
+
+@keyframes d2yWhatsappPulse {
+  0%,75%,100% {
+    box-shadow:0 4px 18px rgba(37,211,102,.35);
+  }
+
+  82% {
+    box-shadow:
+      0 4px 18px rgba(37,211,102,.35),
+      0 0 0 7px rgba(37,211,102,.18);
+  }
+
+  90% {
+    box-shadow:
+      0 4px 18px rgba(37,211,102,.35),
+      0 0 0 14px rgba(37,211,102,0);
+  }
+}
+
+.services-page .d2y-whatsapp-message {
+  position:relative;
+  background:#fff;
+  color:#171717;
+  border-radius:10px;
+  padding:11px 15px;
+  font-size:13px;
+  line-height:1.45;
+  box-shadow:0 4px 20px rgba(0,0,0,.25);
+  opacity:0;
+  visibility:hidden;
+  transform:translateX(10px);
+  transition:opacity .35s,transform .35s,visibility .35s;
+  pointer-events:none;
+}
+
+.services-page .d2y-whatsapp-message::after {
+  content:"";
+  position:absolute;
+  right:-6px;
+  top:50%;
+  transform:translateY(-50%) rotate(45deg);
+  width:12px;
+  height:12px;
+  background:#fff;
+}
+
+.services-page .d2y-whatsapp-message strong {
+  display:block;
+  color:#171717;
+  font-size:13px;
+}
+
+.services-page .d2y-whatsapp-message span {
+  display:block;
+  color:#555;
+  font-size:12px;
+}
+
+.services-page .d2y-whatsapp-message.show {
+  opacity:1;
+  visibility:visible;
+  transform:translateX(0);
+}
+
+/* MOBILE */
+
+@media(max-width:768px) {
+
+  .services-page .brand {
+    font-size:23px;
+  }
+
+  .services-page header nav {
+    gap:6px;
+  }
+
+  .services-page header nav a {
+    padding:7px 9px;
+    font-size:10px;
+  }
+
+  .services-page .page-hero {
+    padding:36px 6%;
+  }
+
+  .services-page .services-grid {
+    grid-template-columns:1fr;
+  }
+
+  .services-page .ceramic-card {
+    grid-column:auto;
+  }
+
+  .services-page .service-card {
+    padding:24px;
+  }
+
+  .services-page .service-card h2 {
+    font-size:23px;
+  }
+
+  .services-page .extras-grid {
+    grid-template-columns:1fr;
+  }
+
+  .services-page .d2y-whatsapp-widget {
+    right:16px;
+    bottom:calc(18px + env(safe-area-inset-bottom,0px));
+    gap:10px;
+  }
+
+  .services-page .d2y-whatsapp-button {
+    width:50px;
+    height:50px;
+  }
+
+  .services-page .d2y-whatsapp-button svg {
+    width:28px;
+    height:28px;
+  }
+
+  .services-page .d2y-whatsapp-message {
+    padding:9px 12px;
+  }
+
+  .services-page footer {
+    padding:28px 65px 85px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+  .services-page .d2y-whatsapp-button {
+    animation:none;
+    transition:none;
+  }
+
+  .services-page .d2y-whatsapp-message {
+    transition:none;
+  }
+
+}
+
+</style>
 </head>
 
 <body class="services-page">
 
-  <header>
-    <a class="brand" href="index.html">D<span>2</span>Y DETAILING</a>
+<header>
 
-    <nav aria-label="Main navigation">
-      <a href="index.html">Home</a>
-
-      <span class="nav-pair">
-        <a class="active" aria-current="page" href="services.html">Services</a>
-        <a href="gift-cards.html">Gift Cards</a>
-      </span>
-
-      <a href="about.html">Our Story</a>
-      <a href="why.html">Why Us</a>
-      <a href="gallery.html">Explore</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="page-hero">
-      <div>
-        <div class="badge">Services &amp; Pricing</div>
-
-        <h1>Our <span>Services</span></h1>
-
-        <h2 style="color:white; font-size:26px; font-weight:900; margin:20px 0;">
-          Every Detail Matters.
-        </h2>
-
-        <p style="color:white; font-size:17px; font-weight:600; line-height:1.7;">
-          From a quick clean to a full detail, we give your car the care and attention it deserves.
-        </p>
-
-        <p style="color:white; font-size:17px; font-weight:700; line-height:1.7; margin-top:15px;">
-          Our goal is simple: to make your car look its best and leave you happy with the results.
-        </p>
-      </div>
-    </section>
-
-    <section class="services-section" aria-label="Valeting and detailing packages">
-      <div class="services-grid">
-
-        <!-- MINI VALET -->
-        <article class="service-card">
-          <h2>Mini Valet</h2>
-          <p class="duration">Approx. 1 hour</p>
-          <p class="description">Regular interior and exterior maintenance.</p>
-
-          <div class="service-bottom">
-            <p class="price">From €70</p>
-            <a class="book-button"
-               href="https://calendly.com/jccm165/30min"
-               target="_blank" rel="noopener noreferrer">
-              Book Now
-            </a>
-
-            <details class="service-details">
-              <summary>View details</summary>
-              <ul class="service-list">
-                <li>Exterior hand wash and hand dry</li>
-                <li>Wheels and tyres cleaned</li>
-                <li>Tyre dressing</li>
-                <li>Seats, carpets, floor mats and boot vacuumed</li>
-                <li>Dashboard, centre console and interior surfaces wiped</li>
-                <li>Door shuts wiped clean</li>
-                <li>Windows cleaned inside and out</li>
-              </ul>
-            </details>
-          </div>
-        </article>
-
-        <!-- FULL VALET -->
-        <article class="service-card">
-          <h2>Full Valet</h2>
-          <p class="duration">Approx. 2 hours 30 minutes</p>
-          <p class="description">Deep interior cleaning and exterior spray protection.</p>
-
-          <div class="service-bottom">
-            <p class="price">From €130</p>
-            <a class="book-button"
-               href="https://calendly.com/jccm165/new-meeting"
-               target="_blank" rel="noopener noreferrer">
-              Book Now
-            </a>
-
-            <details class="service-details">
-              <summary>View details</summary>
-              <ul class="service-list">
-                <li>Everything included in Mini Valet</li>
-                <li>Fabric seats shampooed and extraction cleaned</li>
-                <li>Carpets and floor mats shampooed and extraction cleaned</li>
-                <li>Leather seats cleaned, where applicable</li>
-                <li>Dashboard, door panels, centre console and trims deep cleaned</li>
-                <li>Thorough boot cleaning</li>
-                <li>Door shuts cleaned</li>
-                <li>Exterior spray protection for added shine and water repellency</li>
-              </ul>
-            </details>
-          </div>
-        </article>
-
-        <!-- PREMIUM DETAIL -->
-        <article class="service-card">
-          <h2>Premium Detail</h2>
-          <p class="duration">Approx. 3 hours 30 minutes</p>
-          <p class="description">Detailed cleaning with added paint protection.</p>
-
-          <div class="service-bottom">
-            <p class="price">From €180</p>
-            <a class="book-button"
-               href="https://calendly.com/jccm165/premium-detail"
-               target="_blank" rel="noopener noreferrer">
-              Book Now
-            </a>
-
-            <details class="service-details">
-              <summary>View details</summary>
-              <ul class="service-list">
-                <li>Everything included in Full Valet</li>
-                <li>Targeted steam cleaning on suitable interior surfaces</li>
-                <li>Air vents, seams, crevices and hard-to-reach areas detailed</li>
-                <li>Exterior tar and iron contamination removal</li>
-                <li>Exterior plastics cleaned and dressed</li>
-                <li>Paint sealant applied for added gloss and protection</li>
-              </ul>
-            </details>
-          </div>
-        </article>
-
-        <!-- ONE STEP CORRECTION -->
-        <article class="service-card">
-          <h2>One Step Correction</h2>
-          <p class="duration">Approx. 4–6 hours</p>
-          <p class="description">Restore gloss and reduce light swirls and shallow scratches.</p>
-
-          <div class="service-bottom">
-            <p class="price">From €250</p>
-            <a class="book-button"
-               href="https://calendly.com/jccm165/one-step-correction"
-               target="_blank" rel="noopener noreferrer">
-              Book Now
-            </a>
-
-            <details class="service-details">
-              <summary>View details</summary>
-              <ul class="service-list">
-                <li>Thorough exterior hand wash</li>
-                <li>Wheels and tyres cleaned</li>
-                <li>Exterior decontamination and clay treatment</li>
-                <li>Single-stage machine polish to improve gloss and reduce light swirl marks and shallow scratches</li>
-                <li>Paint protection applied</li>
-                <li>Tyre dressing</li>
-                <li>Basic interior clean included</li>
-              </ul>
-              <p class="detail-note">
-                Deep scratches are not covered by this treatment.
-                Deep interior cleaning is available separately.
-              </p>
-            </details>
-          </div>
-        </article>
-
-        <!-- CERAMIC COATING -->
-        <article class="service-card ceramic-card">
-          <h2>Ceramic Coating</h2>
-          <p class="duration">Approx. 4–6 hours</p>
-          <p class="description">Enhance gloss with durable ceramic paint protection.</p>
-
-          <div class="service-bottom">
-            <p class="price">From €300</p>
-            <a class="book-button"
-               href="https://calendly.com/jccm165/ceramic-coating"
-               target="_blank" rel="noopener noreferrer">
-              Book Now
-            </a>
-
-            <details class="service-details">
-              <summary>View details</summary>
-              <ul class="service-list">
-                <li>Thorough exterior wash</li>
-                <li>Paint decontamination</li>
-                <li>Surface preparation</li>
-                <li>Ceramic coating application</li>
-                <li>Added gloss and water repellency</li>
-              </ul>
-            </details>
-          </div>
-        </article>
-
-      </div>
-
-      <div class="extras">
-        <h2>Optional Extras</h2>
-        <div class="extras-grid">
-          <div class="extra-item">
-            <span>Pet Hair Removal</span>
-            <strong>€25</strong>
-          </div>
-
-          <div class="extra-item">
-            <span>Headlight Restoration</span>
-            <strong>€60 / pair</strong>
-          </div>
-
-          <div class="extra-item">
-            <span>Odour Treatment</span>
-            <strong>€30</strong>
-          </div>
-
-          <div class="extra-item">
-            <span>Leather Seat Coating</span>
-            <strong>€40</strong>
-          </div>
-        </div>
-      </div>
-
-      <div class="booking-notes">
-        <p>€20 booking deposit deducted from your final bill.</p>
-        <p>Mobile appointments require access to water and electricity.</p>
-        <p>All service durations are approximate.</p>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="brand">D<span>2</span>Y DETAILING</div>
-    <p>© 2026 D2Y Detailing Dublin.</p>
-  </footer>
-
-  <a class="whatsapp-float"
-href="https://wa.me/353894999346?text=Hi%2C%20I%E2%80%99m%20interested%20in%20your%20services"
-     target="_blank" rel="noopener noreferrer"
-     aria-label="Contact D2Y Detailing on WhatsApp">
-    WhatsApp
+  <a class="brand" href="index.html">
+    D<span>2</span>Y DETAILING
   </a>
+
+  <nav aria-label="Main navigation">
+
+    <a href="index.html">Home</a>
+
+    <span class="nav-pair">
+
+      <a class="active"
+         aria-current="page"
+         href="services.html">
+        Services
+      </a>
+
+      <a href="gift-cards.html">Gift Cards</a>
+
+    </span>
+
+    <a href="about.html">Our Story</a>
+    <a href="why.html">Why Us</a>
+    <a href="gallery.html">Explore</a>
+    <a href="contact.html">Contact</a>
+
+  </nav>
+
+</header>
+
+<main>
+
+<section class="page-hero">
+
+  <div>
+
+    <div class="badge">
+      Services &amp; Pricing
+    </div>
+
+    <h1>
+      Mobile Car Valeting &amp; <span>Detailing Dublin</span>
+    </h1>
+
+    <h2 style="color:white;font-size:26px;font-weight:900;margin:20px 0;">
+      Every Detail Matters.
+    </h2>
+
+    <p style="color:white;font-size:17px;font-weight:600;line-height:1.7;">
+      Professional mobile car valeting and detailing across Dublin, delivered directly to your home or workplace.
+    </p>
+
+    <p style="color:white;font-size:17px;font-weight:700;line-height:1.7;margin-top:15px;">
+      From regular car cleaning to premium detailing, paint correction and ceramic coating, we give your vehicle the care and attention it deserves.
+    </p>
+
+  </div>
+
+</section>
+
+<section class="services-section" aria-label="Valeting and detailing packages">
+
+<div class="services-grid">
+
+<!-- MINI VALET -->
+
+<article class="service-card" id="mini-valet">
+
+  <h2>Mini Valet</h2>
+
+  <p class="duration">Approx. 1 hour</p>
+
+  <p class="description">
+    Mobile interior and exterior car cleaning, ideal for regular vehicle maintenance.
+  </p>
+
+  <div class="service-bottom">
+
+    <p class="price">From €70</p>
+
+    <a class="book-button"
+       data-service="Mini Valet"
+       data-starting-price="70"
+       href="https://calendly.com/jccm165/30min"
+       target="_blank"
+       rel="noopener noreferrer">
+      Book Now
+    </a>
+
+    <details class="service-details">
+
+      <summary>View details</summary>
+
+      <ul class="service-list">
+        <li>Exterior hand wash and hand dry</li>
+        <li>Wheels and tyres cleaned</li>
+        <li>Tyre dressing</li>
+        <li>Seats, carpets, floor mats and boot vacuumed</li>
+        <li>Dashboard, centre console and interior surfaces wiped</li>
+        <li>Door shuts wiped clean</li>
+        <li>Windows cleaned inside and out</li>
+      </ul>
+
+    </details>
+
+  </div>
+
+</article>
+
+<!-- FULL VALET -->
+
+<article class="service-card" id="full-valet">
+
+  <h2>Full Valet</h2>
+
+  <p class="duration">Approx. 2 hours 30 minutes</p>
+
+  <p class="description">
+    Deep interior car cleaning, upholstery extraction and exterior spray protection for a cleaner, fresher vehicle.
+  </p>
+
+  <div class="service-bottom">
+
+    <p class="price">From €130</p>
+
+    <a class="book-button"
+       data-service="Full Valet"
+       data-starting-price="130"
+       href="https://calendly.com/jccm165/new-meeting"
+       target="_blank"
+       rel="noopener noreferrer">
+      Book Now
+    </a>
+
+    <details class="service-details">
+
+      <summary>View details</summary>
+
+      <ul class="service-list">
+        <li>Everything included in Mini Valet</li>
+        <li>Fabric seats shampooed and extraction cleaned</li>
+        <li>Carpets and floor mats shampooed and extraction cleaned</li>
+        <li>Leather seats cleaned, where applicable</li>
+        <li>Dashboard, door panels, centre console and trims deep cleaned</li>
+        <li>Thorough boot cleaning</li>
+        <li>Door shuts cleaned</li>
+        <li>Exterior spray protection for added shine and water repellency</li>
+      </ul>
+
+    </details>
+
+  </div>
+
+</article>
+
+<!-- PREMIUM DETAIL -->
+
+<article class="service-card" id="premium-detail">
+
+  <h2>Premium Detail</h2>
+
+  <p class="duration">Approx. 3 hours 30 minutes</p>
+
+  <p class="description">
+    Comprehensive mobile car detailing with deep interior cleaning, exterior decontamination and added paint protection.
+  </p>
+
+  <div class="service-bottom">
+
+    <p class="price">From €180</p>
+
+    <a class="book-button"
+       data-service="Premium Detail"
+       data-starting-price="180"
+       href="https://calendly.com/jccm165/premium-detail"
+       target="_blank"
+       rel="noopener noreferrer">
+      Book Now
+    </a>
+
+    <details class="service-details">
+
+      <summary>View details</summary>
+
+      <ul class="service-list">
+        <li>Everything included in Full Valet</li>
+        <li>Targeted steam cleaning on suitable interior surfaces</li>
+        <li>Air vents, seams, crevices and hard-to-reach areas detailed</li>
+        <li>Exterior tar and iron contamination removal</li>
+        <li>Exterior plastics cleaned and dressed</li>
+        <li>Paint sealant applied for added gloss and protection</li>
+      </ul>
+
+    </details>
+
+  </div>
+
+</article>
+
+<!-- ONE STEP CORRECTION -->
+
+<article class="service-card" id="paint-correction">
+
+  <h2>One Step Correction</h2>
+
+  <p class="duration">Approx. 4–6 hours</p>
+
+  <p class="description">
+    Single-stage machine polishing designed to reduce light swirl marks and shallow scratches while enhancing paint gloss and clarity.
+  </p>
+
+  <div class="service-bottom">
+
+    <p class="price">From €250</p>
+
+    <a class="book-button"
+       data-service="One Step Correction"
+       data-starting-price="250"
+       href="https://calendly.com/jccm165/one-step-correction"
+       target="_blank"
+       rel="noopener noreferrer">
+      Book Now
+    </a>
+
+    <details class="service-details">
+
+      <summary>View details</summary>
+
+      <ul class="service-list">
+        <li>Thorough exterior hand wash</li>
+        <li>Wheels and tyres cleaned</li>
+        <li>Exterior decontamination and clay treatment</li>
+        <li>Single-stage machine polish to improve gloss and reduce light swirl marks and shallow scratches</li>
+        <li>Paint protection applied</li>
+        <li>Tyre dressing</li>
+        <li>Basic interior clean included</li>
+      </ul>
+
+      <p class="detail-note">
+        Deep scratches are not covered by this treatment.
+        Deep interior cleaning is available separately.
+      </p>
+
+    </details>
+
+  </div>
+
+</article>
+
+<!-- CERAMIC COATING -->
+
+<article class="service-card ceramic-card" id="ceramic-coating">
+
+  <h2>Ceramic Coating</h2>
+
+  <p class="duration">Approx. 4–6 hours</p>
+
+  <p class="description">
+    Professional ceramic paint protection designed to enhance gloss, improve water repellency and make vehicle maintenance easier.
+  </p>
+
+  <div class="service-bottom">
+
+    <p class="price">From €300</p>
+
+    <a class="book-button"
+       data-service="Ceramic Coating"
+       data-starting-price="300"
+       href="https://calendly.com/jccm165/ceramic-coating"
+       target="_blank"
+       rel="noopener noreferrer">
+      Book Now
+    </a>
+
+    <details class="service-details">
+
+      <summary>View details</summary>
+
+      <ul class="service-list">
+        <li>Thorough exterior wash</li>
+        <li>Paint decontamination</li>
+        <li>Surface preparation</li>
+        <li>Ceramic coating application</li>
+        <li>Added gloss and water repellency</li>
+      </ul>
+
+    </details>
+
+  </div>
+
+</article>
+
+</div>
+
+<!-- OPTIONAL EXTRAS -->
+
+<div class="extras">
+
+  <h2>Optional Extras</h2>
+
+  <div class="extras-grid">
+
+    <div class="extra-item">
+      <span>Pet Hair Removal</span>
+      <strong>€25</strong>
+    </div>
+
+    <div class="extra-item">
+      <span>Headlight Restoration</span>
+      <strong>€60 / pair</strong>
+    </div>
+
+    <div class="extra-item">
+      <span>Odour Treatment</span>
+      <strong>€30</strong>
+    </div>
+
+    <div class="extra-item">
+      <span>Leather Seat Coating</span>
+      <strong>€40</strong>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- BOOKING NOTES -->
+
+<div class="booking-notes">
+
+  <p>€20 booking deposit deducted from your final bill.</p>
+
+  <p>Mobile appointments require access to water and electricity.</p>
+
+  <p>All service durations are approximate.</p>
+
+</div>
+
+<!-- FREQUENTLY ASKED QUESTIONS -->
+
+<div class="faq-section">
+
+  <h2>Frequently Asked Questions</h2>
+
+  <details>
+
+    <summary>Do you offer mobile car valeting across Dublin?</summary>
+
+    <p>
+      Yes. D2Y Detailing provides mobile car valeting and detailing services across Dublin. We come directly to your home or workplace.
+    </p>
+
+  </details>
+
+  <details>
+
+    <summary>How much does a mobile car valet cost?</summary>
+
+    <p>
+      Our Mini Valet starts from €70, Full Valet from €130 and Premium Detail from €180.
+    </p>
+
+  </details>
+
+  <details>
+
+    <summary>How do I book an appointment?</summary>
+
+    <p>
+      Choose your preferred service and select Book Now to view available appointments through our online booking system.
+    </p>
+
+  </details>
+
+  <details>
+
+    <summary>Is a booking deposit required?</summary>
+
+    <p>
+      Yes. A €20 deposit is required to secure your appointment and is deducted from your final bill.
+    </p>
+
+  </details>
+
+  <details>
+
+    <summary>Do I need to provide water and electricity?</summary>
+
+    <p>
+      Mobile appointments require access to water and electricity.
+      Please <a href="contact.html">contact us</a> if you have any questions about your location.
+    </p>
+
+  </details>
+
+  <details>
+
+    <summary>What is the difference between valeting and detailing?</summary>
+
+    <p>
+      Valeting focuses on interior and exterior cleaning, while detailing involves more intensive cleaning, decontamination, paint enhancement and protection, depending on the selected package.
+    </p>
+
+  </details>
+
+</div>
+
+<!-- QUOTE CTA -->
+
+<div class="quote-section">
+
+  <h2>Not sure which service to choose?</h2>
+
+  <p>
+    Tell us about your vehicle and we can help you choose the right service for your needs.
+  </p>
+
+  <a class="book-button"
+     id="quote-whatsapp"
+     href="https://wa.me/353894999346?text=Hi%21%20I%20would%20like%20some%20help%20choosing%20a%20detailing%20service%20for%20my%20vehicle."
+     target="_blank"
+     rel="noopener noreferrer">
+
+    Chat With Us
+
+  </a>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <div class="brand">
+    D<span>2</span>Y DETAILING
+  </div>
+
+  <p>
+    © 2026 D2Y Detailing. All rights reserved.<br>
+    Mobile Valeting &amp; Detailing · Dublin, Ireland.
+  </p>
+
+</footer>
+
+<!-- WHATSAPP FLOATING WIDGET -->
+
+<div class="d2y-whatsapp-widget">
+
+  <div class="d2y-whatsapp-message"
+       id="whatsapp-message"
+       aria-hidden="true">
+
+    <strong>Need a quote?</strong>
+
+    <span>Chat with us!</span>
+
+  </div>
+
+  <a class="d2y-whatsapp-button"
+     id="whatsapp-button"
+     href="https://wa.me/353894999346?text=Hi%21%20I%27m%20interested%20in%20booking%20a%20car%20valeting%20or%20detailing%20service%20with%20D2Y%20Detailing."
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Chat with D2Y Detailing on WhatsApp">
+
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.447-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.075-.149-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51-.173-.008-.372-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.693.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.414-.074-.124-.272-.198-.57-.347M12.05 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.255c.001-5.45 4.436-9.884 9.888-9.884a9.82 9.82 0 0 1 7.021 2.91 9.825 9.825 0 0 1 2.893 7.025c-.003 5.45-4.437 9.884-9.888 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.688 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.485-8.413z"/>
+
+    </svg>
+
+  </a>
+
+</div>
+
+<script>
+
+/* WHATSAPP MESSAGE */
+
+const whatsappMessage =
+  document.getElementById("whatsapp-message");
+
+const whatsappButton =
+  document.getElementById("whatsapp-button");
+
+let whatsappMessageTimer;
+
+function showWhatsappMessage() {
+
+  clearTimeout(whatsappMessageTimer);
+
+  whatsappMessage.classList.add("show");
+
+  whatsappMessageTimer = setTimeout(() => {
+
+    whatsappMessage.classList.remove("show");
+
+  },6000);
+
+}
+
+window.addEventListener("load",() => {
+
+  setTimeout(showWhatsappMessage,3000);
+
+});
+
+whatsappButton.addEventListener("mouseenter",showWhatsappMessage);
+
+whatsappButton.addEventListener("focus",showWhatsappMessage);
+
+/* WHATSAPP EVENT TRACKING */
+
+function trackWhatsappClick(location) {
+
+  if(typeof gtag === "function") {
+
+    gtag("event","whatsapp_click",{
+
+      event_category:"contact",
+
+      event_label:location,
+
+      contact_method:"whatsapp"
+
+    });
+
+  }
+
+}
+
+whatsappButton.addEventListener("click",() => {
+
+  clearTimeout(whatsappMessageTimer);
+
+  whatsappMessage.classList.remove("show");
+
+  trackWhatsappClick("services_floating_button");
+
+});
+
+document.getElementById("quote-whatsapp")
+  .addEventListener("click",() => {
+
+    trackWhatsappClick("services_quote_button");
+
+  });
+
+/* INDIVIDUAL BOOKING CLICK TRACKING */
+
+document.querySelectorAll(".book-button[data-service]")
+  .forEach(button => {
+
+    button.addEventListener("click",() => {
+
+      if(typeof gtag === "function") {
+
+        gtag("event","booking_click",{
+
+          event_category:"booking",
+
+          event_label:button.dataset.service,
+
+          service_name:button.dataset.service,
+
+          starting_price:Number(button.dataset.startingPrice),
+
+          currency:"EUR"
+
+        });
+
+      }
+
+    });
+
+  });
+
+</script>
 
 </body>
 </html>
