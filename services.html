@@ -503,6 +503,7 @@
   display:flex;
   align-items:center;
   gap:12px;
+  pointer-events:none;
 }
 
 .services-page .d2y-whatsapp-button {
@@ -520,6 +521,7 @@
   box-shadow:0 4px 18px rgba(37,211,102,.35);
   animation:d2yWhatsappPulse 9s infinite;
   transition:transform .25s,background .25s;
+  pointer-events:auto;
 }
 
 .services-page .d2y-whatsapp-button svg {
@@ -662,6 +664,8 @@
     padding:28px 65px 85px;
   }
 }
+
+/* ACCESSIBILITY */
 
 @media(prefers-reduced-motion:reduce) {
 
@@ -1014,8 +1018,6 @@
 
   <p>€20 booking deposit deducted from your final bill.</p>
 
-  <p>Mobile appointments require access to water and electricity.</p>
-
   <p>All service durations are approximate.</p>
 
 </div>
@@ -1068,17 +1070,6 @@
 
   <details>
 
-    <summary>Do I need to provide water and electricity?</summary>
-
-    <p>
-      Mobile appointments require access to water and electricity.
-      Please <a href="contact.html">contact us</a> if you have any questions about your location.
-    </p>
-
-  </details>
-
-  <details>
-
     <summary>What is the difference between valeting and detailing?</summary>
 
     <p>
@@ -1089,7 +1080,7 @@
 
 </div>
 
-<!-- QUOTE CTA -->
+<!-- CONTACT CTA -->
 
 <div class="quote-section">
 
@@ -1138,9 +1129,9 @@
        id="whatsapp-message"
        aria-hidden="true">
 
-    <strong>Need a quote?</strong>
+    <strong>Hi there! 👋</strong>
 
-    <span>Chat with us!</span>
+    <span>How can we help?</span>
 
   </div>
 
@@ -1172,6 +1163,7 @@ const whatsappButton =
   document.getElementById("whatsapp-button");
 
 let whatsappMessageTimer;
+let whatsappInitialTimer;
 
 function showWhatsappMessage() {
 
@@ -1189,7 +1181,7 @@ function showWhatsappMessage() {
 
 window.addEventListener("load",() => {
 
-  setTimeout(showWhatsappMessage,3000);
+  whatsappInitialTimer = setTimeout(showWhatsappMessage,3000);
 
 });
 
@@ -1218,6 +1210,8 @@ function trackWhatsappClick(location) {
 }
 
 whatsappButton.addEventListener("click",() => {
+
+  clearTimeout(whatsappInitialTimer);
 
   clearTimeout(whatsappMessageTimer);
 
