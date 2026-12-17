@@ -1,7 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
 <!-- Google Analytics · D2Y Detailing -->
+
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P9PRKTDWB5"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -11,157 +13,649 @@
   gtag('js', new Date());
   gtag('config', 'G-P9PRKTDWB5');
 </script>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Our Story | Direct2You</title>
+
+<!-- SEO -->
+
+<title>Our Story | Mobile Car Detailing Dublin | D2Y Detailing</title>
+
+<meta name="description" content="Discover the story behind D2Y Detailing, a mobile car valeting and detailing service in Dublin, built around convenience, quality and attention to detail.">
+
+<link rel="canonical" href="https://d2y.ie/about.html">
+
+<meta name="robots" content="index, follow">
+
+<!-- OPEN GRAPH -->
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IE">
+<meta property="og:site_name" content="D2Y Detailing">
+<meta property="og:title" content="Our Story | D2Y Detailing">
+<meta property="og:description" content="Every detail has a story. Discover the passion behind our professional mobile car care service in Dublin.">
+<meta property="og:url" content="https://d2y.ie/about.html">
+<meta property="og:image" content="https://d2y.ie/D2Y-paint-inspection.jpg">
+
+<!-- STRUCTURED DATA -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "@id": "https://d2y.ie/about.html#webpage",
+  "url": "https://d2y.ie/about.html",
+  "name": "Our Story | D2Y Detailing",
+  "description": "Discover the story behind D2Y Detailing and our approach to professional mobile car valeting and detailing in Dublin.",
+  "inLanguage": "en-IE",
+  "mainEntity": {
+    "@type": "LocalBusiness",
+    "@id": "https://d2y.ie/#business",
+    "name": "D2Y Detailing",
+    "url": "https://d2y.ie/",
+    "telephone": "+353894999346",
+    "areaServed": "Dublin, Ireland"
+  }
+}
+</script>
+
 <link rel="stylesheet" href="style.css">
 
 <style>
-@media (min-width: 769px) {
-  header {
-    position: relative !important;
-  }
 
-  main {
-    margin-top: 0 !important;
-    padding-top: 40px !important;
-  }
+:root{
+  --green:#a6e63f;
 }
 
-@media (min-width: 701px) {
-  main {
-    padding-top: 30px !important;
-  }
-
-  main h1 {
-    font-size: 48px !important;
-  }
-
-  main img {
-    max-width: 1000px !important;
-    height: auto !important;
-  }
+body{
+  background:#080808;
 }
 
-@media (max-width: 700px) {
-  header {
-    position: relative !important;
-    top: auto !important;
+/* DESKTOP */
+
+@media (min-width:769px){
+
+  header{
+    position:relative !important;
   }
 
-  body {
-    padding-top: 0 !important;
+  main{
+    margin-top:0 !important;
+    padding-top:40px !important;
   }
 
-  main {
-    margin-top: 0 !important;
-    padding: 30px 20px 90px !important;
-  }
-
-  main h1 {
-    font-size: 34px !important;
-    line-height: 1.12 !important;
-    margin: 16px 0 24px !important;
-  }
-
-  main img {
-    width: 100% !important;
-    height: auto !important;
-    border-radius: 14px !important;
-  }
-
-  main p {
-    font-size: 16px !important;
-    line-height: 1.65 !important;
-  }
-
-  main a {
-    display: block !important;
-    width: 100% !important;
-    font-size: 15px !important;
-    padding: 16px !important;
-  }
 }
+
+@media (min-width:701px){
+
+  main{
+    padding-top:30px !important;
+  }
+
+  main h1{
+    font-size:48px !important;
+  }
+
+  main img{
+    max-width:1000px !important;
+    height:auto !important;
+  }
+
+}
+
+/* MOBILE */
+
+@media (max-width:700px){
+
+  header{
+    position:relative !important;
+    top:auto !important;
+  }
+
+  body{
+    padding-top:0 !important;
+  }
+
+  main{
+    margin-top:0 !important;
+    padding:30px 20px 90px !important;
+  }
+
+  main h1{
+    font-size:34px !important;
+    line-height:1.12 !important;
+    margin:16px 0 24px !important;
+  }
+
+  main img{
+    width:100% !important;
+    height:auto !important;
+    border-radius:14px !important;
+  }
+
+  main p{
+    font-size:16px !important;
+    line-height:1.65 !important;
+  }
+
+  main .story-cta{
+    display:block !important;
+    width:100% !important;
+    font-size:15px !important;
+    padding:16px !important;
+  }
+
+}
+
+/* STORY CONTENT */
+
+.story-content{
+  max-width:1000px;
+  margin:30px auto 0;
+  font-size:20px;
+  line-height:1.8;
+  color:#e6e6e6;
+}
+
+.story-content p{
+  margin-top:24px;
+}
+
+.story-content p:first-child{
+  margin-top:0;
+}
+
+.story-cta{
+  display:inline-block;
+  box-sizing:border-box;
+  margin-top:20px;
+  padding:18px 24px;
+  background:var(--green);
+  color:#080808;
+  border-radius:12px;
+  font-size:16px;
+  font-weight:800;
+  text-decoration:none;
+  text-align:center;
+  transition:background .25s,transform .25s;
+}
+
+.story-cta:hover{
+  background:#fff;
+  color:#080808;
+  transform:translateY(-3px);
+}
+
+.story-cta:focus-visible{
+  outline:3px solid #fff;
+  outline-offset:4px;
+}
+
+/* FOOTER */
+
+footer{
+  background:#080808;
+  border-top:1px solid rgba(166,230,63,.2);
+  text-align:center;
+  padding:35px 75px 90px;
+}
+
+footer .brand{
+  font-size:26px;
+  margin-bottom:12px;
+}
+
+footer p{
+  color:#aaa;
+  font-size:12px;
+  line-height:1.7;
+  margin:0 auto;
+}
+
+/* WHATSAPP WIDGET */
+
+.d2y-whatsapp-widget{
+  position:fixed;
+  right:24px;
+  bottom:calc(24px + env(safe-area-inset-bottom,0px));
+  z-index:10000;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  pointer-events:none;
+}
+
+.d2y-whatsapp-button{
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:60px;
+  height:60px;
+  flex-shrink:0;
+  border-radius:50%;
+  background:#25D366;
+  color:#fff;
+  text-decoration:none;
+  box-shadow:0 4px 18px rgba(37,211,102,.35);
+  animation:d2yWhatsappPulse 9s infinite;
+  transition:transform .25s,background .25s;
+  pointer-events:auto;
+}
+
+.d2y-whatsapp-button svg{
+  width:33px;
+  height:33px;
+  fill:currentColor;
+}
+
+.d2y-whatsapp-button:hover{
+  background:#20ba59;
+  transform:translateY(-3px) scale(1.06);
+  animation:none;
+}
+
+.d2y-whatsapp-button:focus-visible{
+  outline:3px solid #fff;
+  outline-offset:4px;
+}
+
+/* WHATSAPP ANIMATION */
+
+@keyframes d2yWhatsappPulse{
+
+  0%,75%,100%{
+    box-shadow:0 4px 18px rgba(37,211,102,.35);
+  }
+
+  82%{
+    box-shadow:
+      0 4px 18px rgba(37,211,102,.35),
+      0 0 0 7px rgba(37,211,102,.18);
+  }
+
+  90%{
+    box-shadow:
+      0 4px 18px rgba(37,211,102,.35),
+      0 0 0 14px rgba(37,211,102,0);
+  }
+
+}
+
+/* WHATSAPP MESSAGE */
+
+.d2y-whatsapp-message{
+  position:relative;
+  background:#fff;
+  color:#171717;
+  border-radius:10px;
+  padding:11px 15px;
+  font-size:13px;
+  line-height:1.45;
+  box-shadow:0 4px 20px rgba(0,0,0,.25);
+  opacity:0;
+  visibility:hidden;
+  transform:translateX(10px);
+  transition:
+    opacity .35s,
+    transform .35s,
+    visibility .35s;
+  pointer-events:none;
+}
+
+.d2y-whatsapp-message::after{
+  content:"";
+  position:absolute;
+  right:-6px;
+  top:50%;
+  transform:translateY(-50%) rotate(45deg);
+  width:12px;
+  height:12px;
+  background:#fff;
+}
+
+.d2y-whatsapp-message strong{
+  display:block;
+  color:#171717;
+  font-size:13px;
+  font-weight:800;
+}
+
+.d2y-whatsapp-message span{
+  display:block;
+  color:#555;
+  font-size:12px;
+}
+
+.d2y-whatsapp-message.show{
+  opacity:1;
+  visibility:visible;
+  transform:translateX(0);
+}
+
+/* WHATSAPP MOBILE */
+
+@media(max-width:768px){
+
+  .d2y-whatsapp-widget{
+    right:16px;
+    bottom:calc(18px + env(safe-area-inset-bottom,0px));
+    gap:10px;
+  }
+
+  .d2y-whatsapp-button{
+    width:50px;
+    height:50px;
+  }
+
+  .d2y-whatsapp-button svg{
+    width:28px;
+    height:28px;
+  }
+
+  .d2y-whatsapp-message{
+    padding:9px 12px;
+  }
+
+  .d2y-whatsapp-message strong{
+    font-size:12px;
+  }
+
+  .d2y-whatsapp-message span{
+    font-size:11px;
+  }
+
+  footer{
+    padding:28px 65px 85px;
+  }
+
+  footer .brand{
+    font-size:23px;
+  }
+
+  footer p{
+    font-size:11px;
+  }
+
+}
+
+/* ACCESSIBILITY */
+
+@media(prefers-reduced-motion:reduce){
+
+  .d2y-whatsapp-button{
+    animation:none;
+    transition:none;
+  }
+
+  .d2y-whatsapp-message,
+  .story-cta{
+    transition:none;
+  }
+
+}
+
 </style>
 </head>
 
 <body>
 
+<!-- HEADER -->
+
 <header>
-  <a class="brand" href="index.html">Direct<span>2</span>You</a>
-  <nav>
+
+  <a class="brand" href="index.html">
+    Direct<span>2</span>You
+  </a>
+
+  <nav aria-label="Main navigation">
+
     <a href="index.html">Home</a>
+
     <a href="services.html">Services</a>
+
     <a href="gift-cards.html">Gift Cards</a>
-    <a class="active" href="about.html">Our Story</a>
+
+    <a class="active"
+       aria-current="page"
+       href="about.html">
+      Our Story
+    </a>
+
     <a href="why.html">Why Us</a>
+
     <a href="gallery.html">Explore</a>
+
     <a href="contact.html">Contact</a>
+
   </nav>
+
 </header>
 
-<main style="background:#080808; color:#fff; padding:50px 20px;">
-  <div style="max-width:1000px; margin:0 auto;">
+<!-- MAIN CONTENT -->
 
-    <p style="color:#a8ed32; letter-spacing:3px; font-size:13px;">
+<main style="background:#080808;color:#fff;padding:50px 20px;">
+
+  <div style="max-width:1000px;margin:0 auto;">
+
+    <p style="color:#a6e63f;letter-spacing:3px;font-size:13px;">
+
       THE STORY BEHIND D2Y
+
     </p>
 
-    <h1 style="font-size:clamp(34px,7vw,72px); line-height:1.1; margin:20px 0 30px;">
+    <h1 style="font-size:clamp(34px,7vw,72px);line-height:1.1;margin:20px 0 30px;">
+
       EVERY DETAIL<br>
-      <span style="color:#a8ed32;">HAS A STORY</span>
+
+      <span style="color:#a6e63f;">
+        HAS A STORY
+      </span>
+
     </h1>
 
     <img
       src="D2Y-paint-inspection.jpg"
-      alt="The person behind D2Y inspecting a car"
-      style="display:block; width:100%; max-width:750px; height:auto; margin:24px auto; border-radius:18px;"
+      alt="D2Y Detailing inspecting vehicle paintwork during a professional car detailing service"
+      decoding="async"
+      style="display:block;width:100%;max-width:750px;height:auto;margin:24px auto;border-radius:18px;"
     >
 
-    <div style="max-width:1000px; margin:30px auto 0; font-size:20px; line-height:1.8; color:#e6e6e6;">
+    <div class="story-content">
 
       <p>
+
         D2Y was created from a simple idea:
         to make professional car care easy and convenient.
+
       </p>
 
-      <p style="margin-top:24px;">
-        We bring professional detailing directly to your doorstep,
-        wherever you are in Dublin, saving you time without
-        compromising on quality.
+      <p>
+
+        We bring professional mobile valeting and detailing directly to your doorstep, wherever you are in Dublin, saving you time without compromising on quality.
+
       </p>
 
-      <p style="margin-top:24px;">
-        We use carefully selected products and pay attention
-        to every detail to keep your car looking its best.
+      <p>
+
+        We use carefully selected products and pay attention to every detail to keep your car looking its best.
+
       </p>
 
-      <p style="margin-top:24px;">
-        Whether it’s your everyday car or your dream car,
-        we treat every vehicle as if it were our own.
+      <p>
+
+        Whether it’s your everyday car or your dream car, we treat every vehicle as if it were our own.
+
       </p>
 
-      <p style="margin-top:24px;">
+      <p>
+
         Because your car deserves the best.
+
       </p>
 
       <a
-        href="services.html"
-        style="display:inline-block; box-sizing:border-box; margin-top:20px; padding:18px 24px; background:#a8ed32; color:#080808; border-radius:12px; font-size:16px; font-weight:800; text-decoration:none; text-align:center;"
-      >
+        class="story-cta"
+        id="story-services-button"
+        href="services.html">
+
         VIEW SERVICES &amp; PRICES →
+
       </a>
 
     </div>
+
   </div>
+
 </main>
 
+<!-- FOOTER -->
+
 <footer>
-  <div class="brand">Direct<span>2</span>You</div>
-  <p>© 2026 Direct2You Dublin.</p>
+
+  <div class="brand">
+
+    Direct<span>2</span>You
+
+  </div>
+
+  <p>
+
+    © 2026 D2Y Detailing. All rights reserved.<br>
+
+    Mobile Valeting &amp; Detailing · Dublin, Ireland.
+
+  </p>
+
 </footer>
 
-<a class="whatsapp-float" href="https://wa.me/353894999346">WhatsApp</a>
+<!-- WHATSAPP FLOATING WIDGET -->
+
+<div class="d2y-whatsapp-widget">
+
+  <div
+    class="d2y-whatsapp-message"
+    id="whatsapp-message"
+    aria-hidden="true">
+
+    <strong>Hi there! 👋</strong>
+
+    <span>How can we help?</span>
+
+  </div>
+
+  <a
+    class="d2y-whatsapp-button"
+    id="whatsapp-button"
+    href="https://wa.me/353894999346?text=Hi%21%20I%27m%20interested%20in%20booking%20a%20car%20valeting%20or%20detailing%20service%20with%20D2Y%20Detailing."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with D2Y Detailing on WhatsApp">
+
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.447-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.075-.149-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51-.173-.008-.372-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.693.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.414-.074-.124-.272-.198-.57-.347M12.05 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.255c.001-5.45 4.436-9.884 9.888-9.884a9.82 9.82 0 0 1 7.021 2.91 9.825 9.825 0 0 1 2.893 7.025c-.003 5.45-4.437 9.884-9.888 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.688 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.485-8.413z"/>
+
+    </svg>
+
+  </a>
+
+</div>
+
+<script>
+
+/* WHATSAPP MESSAGE */
+
+const whatsappMessage =
+  document.getElementById("whatsapp-message");
+
+const whatsappButton =
+  document.getElementById("whatsapp-button");
+
+let whatsappMessageTimer;
+let whatsappInitialTimer;
+
+function showWhatsappMessage(){
+
+  clearTimeout(whatsappMessageTimer);
+
+  whatsappMessage.classList.add("show");
+
+  whatsappMessageTimer = setTimeout(() => {
+
+    whatsappMessage.classList.remove("show");
+
+  },6000);
+
+}
+
+/* INITIAL MESSAGE */
+
+window.addEventListener("load",() => {
+
+  whatsappInitialTimer =
+    setTimeout(showWhatsappMessage,3000);
+
+});
+
+/* HOVER AND KEYBOARD FOCUS */
+
+whatsappButton.addEventListener(
+  "mouseenter",
+  showWhatsappMessage
+);
+
+whatsappButton.addEventListener(
+  "focus",
+  showWhatsappMessage
+);
+
+/* WHATSAPP ANALYTICS */
+
+whatsappButton.addEventListener("click",() => {
+
+  clearTimeout(whatsappInitialTimer);
+
+  clearTimeout(whatsappMessageTimer);
+
+  whatsappMessage.classList.remove("show");
+
+  if(typeof gtag === "function"){
+
+    gtag("event","whatsapp_click",{
+
+      event_category:"contact",
+
+      event_label:"about_page",
+
+      contact_method:"whatsapp"
+
+    });
+
+  }
+
+});
+
+/* SERVICES CTA TRACKING */
+
+document.getElementById("story-services-button")
+  .addEventListener("click",() => {
+
+    if(typeof gtag === "function"){
+
+      gtag("event","services_click",{
+
+        event_category:"navigation",
+
+        event_label:"about_page"
+
+      });
+
+    }
+
+  });
+
+</script>
 
 </body>
 </html>
