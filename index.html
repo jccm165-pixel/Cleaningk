@@ -15,6 +15,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <!-- SEO -->
+
 <title>Mobile Car Valeting &amp; Detailing Dublin | D2Y Detailing</title>
 
 <meta name="description" content="Professional mobile car valeting and detailing in Dublin. Full valets, paint correction and ceramic coating at your home or workplace. Book online today.">
@@ -24,6 +25,7 @@
 <meta name="robots" content="index, follow">
 
 <!-- OPEN GRAPH -->
+
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_IE">
 <meta property="og:site_name" content="D2Y Detailing">
@@ -32,6 +34,7 @@
 <meta property="og:url" content="https://d2y.ie/">
 
 <!-- STRUCTURED DATA -->
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -115,6 +118,8 @@ body{
   --soft:#cfcfcf;
 }
 
+/* HEADER */
+
 header{
   position:fixed;
   top:0;
@@ -165,6 +170,8 @@ nav a:hover{
   background:var(--green);
 }
 
+/* HERO */
+
 .hero{
   min-height:100vh;
   display:flex;
@@ -210,7 +217,7 @@ nav a:hover{
   margin:0;
 }
 
-/* ORIGINAL D2Y VISUAL BRAND */
+/* D2Y BRAND */
 
 .hero .brand-heading{
   font-size:76px;
@@ -231,6 +238,8 @@ nav a:hover{
   max-width:640px;
   margin-bottom:34px;
 }
+
+/* MAIN BUTTONS */
 
 .btn{
   display:inline-block;
@@ -297,6 +306,8 @@ section{
 .section-title p{
   color:var(--soft);
 }
+
+/* SMALL MOBILE DEVICES */
 
 @media (max-width:600px){
 
@@ -590,14 +601,47 @@ body::-webkit-scrollbar{
   width:0;
 }
 
-/* WHATSAPP FLOATING BUTTON */
+/* PREMIUM FOOTER */
 
-.whatsapp-float{
+footer{
+  background:#050505;
+  border-top:1px solid rgba(166,230,63,.2);
+  text-align:center;
+  padding:35px 90px 90px;
+}
+
+footer .brand{
+  font-size:26px;
+  margin-bottom:12px;
+}
+
+footer p{
+  color:#aaa;
+  font-size:12px;
+  line-height:1.7;
+  max-width:650px;
+  margin:0 auto;
+}
+
+/* WHATSAPP CONTAINER */
+
+.whatsapp-widget{
   position:fixed;
   right:24px;
   bottom:calc(24px + env(safe-area-inset-bottom, 0px));
+  z-index:10000;
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+/* WHATSAPP FLOATING BUTTON */
+
+.whatsapp-float{
+  position:relative;
   width:60px;
   height:60px;
+  flex-shrink:0;
   background:#25D366;
   color:#fff;
   border-radius:50%;
@@ -605,20 +649,21 @@ body::-webkit-scrollbar{
   align-items:center;
   justify-content:center;
   text-decoration:none;
-  z-index:10000;
-  box-shadow:0 5px 25px rgba(37,211,102,.4);
+  box-shadow:0 4px 18px rgba(37,211,102,.35);
   transition:transform .25s, background .25s;
+  animation:whatsappPulse 9s infinite;
 }
 
 .whatsapp-float svg{
-  width:34px;
-  height:34px;
+  width:33px;
+  height:33px;
   fill:currentColor;
 }
 
 .whatsapp-float:hover{
-  transform:translateY(-4px) scale(1.06);
+  transform:translateY(-3px) scale(1.06);
   background:#20ba59;
+  animation:none;
 }
 
 .whatsapp-float:focus-visible{
@@ -626,56 +671,136 @@ body::-webkit-scrollbar{
   outline-offset:4px;
 }
 
-.whatsapp-tooltip{
-  position:absolute;
-  right:72px;
-  white-space:nowrap;
-  background:#111;
-  color:#fff;
-  border:1px solid rgba(166,230,63,.35);
-  padding:10px 15px;
-  border-radius:8px;
-  font-size:13px;
-  font-weight:700;
-  opacity:0;
-  visibility:hidden;
-  pointer-events:none;
-  transition:.25s;
+/* SOFT WHATSAPP PULSE */
+
+@keyframes whatsappPulse{
+
+  0%, 75%, 100%{
+    box-shadow:0 4px 18px rgba(37,211,102,.35);
+  }
+
+  82%{
+    box-shadow:
+      0 4px 18px rgba(37,211,102,.35),
+      0 0 0 7px rgba(37,211,102,.18);
+  }
+
+  90%{
+    box-shadow:
+      0 4px 18px rgba(37,211,102,.35),
+      0 0 0 14px rgba(37,211,102,0);
+  }
+
 }
 
-.whatsapp-float:hover .whatsapp-tooltip,
-.whatsapp-float:focus-visible .whatsapp-tooltip{
+/* WHATSAPP CHAT MESSAGE */
+
+.whatsapp-message{
+  position:relative;
+  background:#fff;
+  color:#171717;
+  border-radius:10px;
+  padding:11px 15px;
+  font-size:13px;
+  line-height:1.45;
+  box-shadow:0 4px 20px rgba(0,0,0,.25);
+  opacity:0;
+  visibility:hidden;
+  transform:translateX(10px);
+  transition:
+    opacity .35s ease,
+    transform .35s ease,
+    visibility .35s;
+  pointer-events:none;
+}
+
+.whatsapp-message::after{
+  content:"";
+  position:absolute;
+  right:-6px;
+  top:50%;
+  transform:translateY(-50%) rotate(45deg);
+  width:12px;
+  height:12px;
+  background:#fff;
+}
+
+.whatsapp-message strong{
+  display:block;
+  font-size:13px;
+  font-weight:800;
+  color:#171717;
+}
+
+.whatsapp-message span{
+  display:block;
+  font-size:12px;
+  color:#555;
+}
+
+.whatsapp-message.show{
   opacity:1;
   visibility:visible;
+  transform:translateX(0);
 }
+
+/* WHATSAPP MOBILE */
 
 @media screen and (max-width:768px){
 
+  .whatsapp-widget{
+    right:16px;
+    bottom:calc(18px + env(safe-area-inset-bottom, 0px));
+    gap:10px;
+  }
+
   .whatsapp-float{
-    right:18px;
-    bottom:calc(20px + env(safe-area-inset-bottom, 0px));
-    width:56px;
-    height:56px;
+    width:50px;
+    height:50px;
   }
 
   .whatsapp-float svg{
-    width:32px;
-    height:32px;
+    width:28px;
+    height:28px;
   }
 
-  .whatsapp-tooltip{
-    display:none;
+  .whatsapp-message{
+    padding:9px 12px;
+  }
+
+  .whatsapp-message strong{
+    font-size:12px;
+  }
+
+  .whatsapp-message span{
+    font-size:11px;
+  }
+
+  footer{
+    padding:28px 75px 85px;
+  }
+
+  footer .brand{
+    font-size:23px;
+  }
+
+  footer p{
+    font-size:11px;
   }
 
 }
 
+/* ACCESSIBILITY */
+
 @media (prefers-reduced-motion:reduce){
 
-  .hero-content{
+  .hero-content,
+  .whatsapp-float{
     animation:none;
   }
 
   .whatsapp-float,
+  .whatsapp-message,
   .btn{
     transition:none;
   }
@@ -708,11 +833,13 @@ body::-webkit-scrollbar{
 <section class="hero video-hero">
 
   <!-- DESKTOP VIDEO -->
+
   <video autoplay muted loop playsinline class="bg-video" id="desktop-video" aria-hidden="true">
     <source src="D53B00A5-3E65-463F-8845-0B1E1368568A.mov">
   </video>
 
   <!-- MOBILE VIDEO -->
+
   <video autoplay muted loop playsinline class="bg-video" id="mobile-video" aria-hidden="true">
     <source src="d2y-mobile.MP4" type="video/mp4">
   </video>
@@ -751,38 +878,55 @@ body::-webkit-scrollbar{
 
 </main>
 
+<!-- FOOTER -->
+
 <footer>
 
-  <div class="brand">Direct<span>2</span>You</div>
+  <div class="brand">
+    Direct<span>2</span>You
+  </div>
 
   <p>
-    © 2026 Direct2You Mobile Valeting &amp; Detailing. Dublin, Ireland.
+    © 2026 D2Y Detailing. All rights reserved.<br>
+    Mobile Valeting &amp; Detailing · Dublin, Ireland.
   </p>
 
 </footer>
 
-<!-- WHATSAPP BUTTON -->
+<!-- WHATSAPP WIDGET -->
 
-<a
-  class="whatsapp-float"
-  href="https://wa.me/353894999346?text=Hi%21%20I%27m%20interested%20in%20booking%20a%20car%20valeting%20or%20detailing%20service%20with%20D2Y%20Detailing."
-  target="_blank"
-  rel="noopener noreferrer"
-  aria-label="Chat with D2Y Detailing on WhatsApp"
-  onclick="if(typeof gtag === 'function'){gtag('event','whatsapp_click',{'event_category':'contact','event_label':'homepage'});}"
->
+<div class="whatsapp-widget">
 
-  <span class="whatsapp-tooltip">
-    Chat with us
-  </span>
+  <div class="whatsapp-message" id="whatsapp-message" aria-hidden="true">
 
-  <svg viewBox="0 0 24 24" aria-hidden="true">
-    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.447-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.075-.149-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51-.173-.008-.372-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.693.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.414-.074-.124-.272-.198-.57-.347M12.05 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.255c.001-5.45 4.436-9.884 9.888-9.884a9.82 9.82 0 0 1 7.021 2.91 9.825 9.825 0 0 1 2.893 7.025c-.003 5.45-4.437 9.884-9.888 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.688 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.485-8.413z"/>
-  </svg>
+    <strong>Need a quote?</strong>
 
-</a>
+    <span>Chat with us!</span>
+
+  </div>
+
+  <a
+    class="whatsapp-float"
+    id="whatsapp-button"
+    href="https://wa.me/353894999346?text=Hi%21%20I%27m%20interested%20in%20booking%20a%20car%20valeting%20or%20detailing%20service%20with%20D2Y%20Detailing."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with D2Y Detailing on WhatsApp"
+  >
+
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.447-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.075-.149-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51-.173-.008-.372-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.693.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.414-.074-.124-.272-.198-.57-.347M12.05 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.255c.001-5.45 4.436-9.884 9.888-9.884a9.82 9.82 0 0 1 7.021 2.91 9.825 9.825 0 0 1 2.893 7.025c-.003 5.45-4.437 9.884-9.888 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.688 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.485-8.413z"/>
+
+    </svg>
+
+  </a>
+
+</div>
 
 <script>
+
+/* VIDEO PLAYBACK */
 
 function iniciarVideo(){
 
@@ -809,6 +953,74 @@ document.addEventListener("touchend", iniciarVideo);
 
 document.addEventListener("visibilitychange", () => {
   if(!document.hidden) iniciarVideo();
+});
+
+/* WHATSAPP MESSAGE AND ANALYTICS */
+
+const whatsappMessage = document.getElementById("whatsapp-message");
+
+const whatsappButton = document.getElementById("whatsapp-button");
+
+let whatsappMessageTimer;
+
+function showWhatsappMessage(){
+
+  clearTimeout(whatsappMessageTimer);
+
+  whatsappMessage.classList.add("show");
+
+  whatsappMessageTimer = setTimeout(() => {
+
+    whatsappMessage.classList.remove("show");
+
+  }, 6000);
+
+}
+
+/* SHOW MESSAGE AFTER 3 SECONDS */
+
+window.addEventListener("load", () => {
+
+  setTimeout(showWhatsappMessage, 3000);
+
+});
+
+/* SHOW MESSAGE ON DESKTOP HOVER */
+
+whatsappButton.addEventListener("mouseenter", () => {
+
+  showWhatsappMessage();
+
+});
+
+whatsappButton.addEventListener("focus", () => {
+
+  showWhatsappMessage();
+
+});
+
+/* TRACK WHATSAPP CLICKS */
+
+whatsappButton.addEventListener("click", () => {
+
+  whatsappMessage.classList.remove("show");
+
+  clearTimeout(whatsappMessageTimer);
+
+  if(typeof gtag === "function"){
+
+    gtag("event", "whatsapp_click", {
+
+      event_category:"contact",
+
+      event_label:"homepage",
+
+      contact_method:"whatsapp"
+
+    });
+
+  }
+
 });
 
 </script>
