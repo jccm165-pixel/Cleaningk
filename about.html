@@ -2,6 +2,17 @@
 <html lang="en">
 <head>
 
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- PERFORMANCE OPTIMISATION -->
+
+<link rel="preload"
+      as="image"
+      href="D2Y-paint-inspection.webp"
+      type="image/webp"
+      fetchpriority="high">
+
 <!-- Google Analytics · D2Y Detailing -->
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P9PRKTDWB5"></script>
@@ -13,9 +24,6 @@
   gtag('js', new Date());
   gtag('config', 'G-P9PRKTDWB5');
 </script>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <!-- SEO -->
 
@@ -35,7 +43,9 @@
 <meta property="og:title" content="Our Story | D2Y Detailing">
 <meta property="og:description" content="Every detail has a story. Discover the passion behind our professional mobile car care service in Dublin.">
 <meta property="og:url" content="https://d2y.ie/about.html">
-<meta property="og:image" content="https://d2y.ie/D2Y-paint-inspection.jpg">
+<meta property="og:image" content="https://d2y.ie/D2Y-paint-inspection.webp">
+<meta property="og:image:width" content="896">
+<meta property="og:image:height" content="593">
 
 <!-- STRUCTURED DATA -->
 
@@ -145,6 +155,18 @@ body{
     padding:16px !important;
   }
 
+}
+
+/* OPTIMISED STORY IMAGE */
+
+.story-image{
+  display:block;
+  width:100%;
+  max-width:750px;
+  height:auto;
+  aspect-ratio:896 / 593;
+  margin:24px auto;
+  border-radius:18px;
 }
 
 /* STORY CONTENT */
@@ -454,12 +476,17 @@ footer p{
 
     </h1>
 
+    <!-- OPTIMISED WEBP IMAGE -->
+
     <img
-      src="D2Y-paint-inspection.jpg"
+      class="story-image"
+      src="D2Y-paint-inspection.webp"
       alt="D2Y Detailing inspecting vehicle paintwork during a professional car detailing service"
-      decoding="async"
-      style="display:block;width:100%;max-width:750px;height:auto;margin:24px auto;border-radius:18px;"
-    >
+      width="896"
+      height="593"
+      loading="eager"
+      fetchpriority="high"
+      decoding="async">
 
     <div class="story-content">
 
