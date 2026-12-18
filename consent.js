@@ -1,10 +1,13 @@
-/* D2Y DETAILING — COOKIE CONSENT V2 */
+/* D2Y DETAILING — BASIC COOKIE CONSENT V2 */
 
 (function () {
   "use strict";
 
   const KEY = "d2y_cookie_consent_v1";
   const MAX_AGE = 180 * 24 * 60 * 60 * 1000;
+
+  const GA_ID = "G-P9PRKTDWB5";
+  const ADS_ID = "AW-18642876617";
 
   window.dataLayer = window.dataLayer || [];
 
@@ -20,6 +23,8 @@
         saved &&
         typeof saved.analytics === "boolean" &&
         typeof saved.marketing === "boolean" &&
+        typeof saved.timestamp === "number" &&
+        saved.timestamp <= Date.now() &&
         Date.now() - saved.timestamp < MAX_AGE
       ) {
         return saved;
@@ -40,53 +45,173 @@
 
   const saved = readConsent();
 
+  let currentConsent = saved || {
+    analytics: false,
+    marketing: false
+  };
+
+  let googleStarted = false;
+
+  window.d2yHasConsent = function (category) {
+    return currentConsent[category] === true;
+  };
+
   gtag("consent", "default", {
     ...consentState(
-      saved ? saved.analytics : false,
-      saved ? saved.marketing : false
+      currentConsent.analytics,
+      currentConsent.marketing
     ),
     wait_for_update: 500
   });
 
   gtag("set", "ads_data_redaction", true);
 
+  function startGoogle() {
+
+    if (googleStarted) return;
+
+    if (
+      !currentConsent.analytics &&
+      !currentConsent.marketing
+    ) {
+      return;
+    }
+
+    googleStarted = true;
+
+    gtag("js", new Date());
+
+    if (currentConsent.analytics) {
+
+      gtag("config", GA_ID, {
+        allow_google_signals: currentConsent.marketing,
+        allow_ad_personalization_signals:
+          currentConsent.marketing
+      });
+
+    }
+
+    if (currentConsent.marketing) {
+
+      gtag("config", ADS_ID);
+
+    }
+
+    const script = document.createElement("script");
+
+    script.async = true;
+
+    script.src =
+      "https://www.googletagmanager.com/gtag/js?id=" +
+      (currentConsent.analytics ? GA_ID : ADS_ID);
+
+    document.head.appendChild(script);
+  }
+
+  /* ANALYTICS EVENTS */
+
+  window.d2yTrackAnalytics = function (eventName, parameters) {
+
+    if (!currentConsent.analytics || !googleStarted) {
+      return;
+    }
+
+    gtag("event", eventName, {
+      ...(parameters || {}),
+      send_to: GA_ID
+    });
+
+  };
+
+  /* GOOGLE ADS CONVERSIONS */
+
+  window.d2yTrackConversion = function (label, parameters) {
+
+    if (!currentConsent.marketing || !googleStarted) {
+      return;
+    }
+
+    gtag("event", "conversion", {
+      ...(parameters || {}),
+      send_to: ADS_ID + "/" + label
+    });
+
+  };
+
+  /* REMOVE OPTIONAL COOKIES */
+
   function removeCookies(analytics, marketing) {
+
     const cookies = document.cookie.split(";");
 
     cookies.forEach(function (cookie) {
+
       const name = cookie.split("=")[0].trim();
 
       const analyticsCookie =
         /^(_ga($|_)|_gid$|_gat($|_))/.test(name);
 
       const marketingCookie =
-        /^(_gcl_|_gac_)/.test(name);
+        /^(_gcl_|_gac_|_gads$|_gpi$)/.test(name);
 
       if (
         (!analytics && analyticsCookie) ||
         (!marketing && marketingCookie)
       ) {
+
         ["", location.hostname, ".d2y.ie", "d2y.ie"]
           .forEach(function (domain) {
+
             document.cookie =
               name +
               "=; Max-Age=0; Path=/" +
               (domain ? "; Domain=" + domain : "");
+
           });
+
       }
+
     });
+
   }
 
+  removeCookies(
+    currentConsent.analytics,
+    currentConsent.marketing
+  );
+
+  startGoogle();
+
+  /* SAVE COOKIE PREFERENCES */
+
   function saveConsent(analytics, marketing) {
+
+    const previousConsent = currentConsent;
+
+    const requiresReload =
+      googleStarted &&
+      (
+        previousConsent.analytics !== analytics ||
+        previousConsent.marketing !== marketing
+      );
+
+    currentConsent = {
+      analytics: analytics,
+      marketing: marketing,
+      timestamp: Date.now()
+    };
+
+    let persisted = false;
+
     try {
+
       localStorage.setItem(
         KEY,
-        JSON.stringify({
-          analytics: analytics,
-          marketing: marketing,
-          timestamp: Date.now()
-        })
+        JSON.stringify(currentConsent)
       );
+
+      persisted = true;
+
     } catch (error) {}
 
     gtag(
@@ -107,10 +232,25 @@
 
     banner.hidden = true;
     settings.hidden = false;
+
+    if (requiresReload && persisted) {
+
+      window.location.reload();
+
+      return;
+
+    }
+
+    startGoogle();
+
     settings.focus();
+
   }
 
+  /* COOKIE BANNER DESIGN */
+
   function initialiseBanner() {
+
     if (document.getElementById("d2y-cookie-banner")) {
       return;
     }
@@ -118,6 +258,7 @@
     const style = document.createElement("style");
 
     style.textContent = `
+
       #d2y-cookie-banner[hidden],
       #d2y-cookie-settings[hidden],
       #d2y-cookie-preferences[hidden] {
@@ -252,6 +393,7 @@
       }
 
       @media (max-width: 600px) {
+
         #d2y-cookie-banner {
           left: 12px;
           bottom: calc(12px + env(safe-area-inset-bottom, 0px));
@@ -264,7 +406,9 @@
         #d2y-cookie-banner h2 {
           font-size: 18px;
         }
+
       }
+
     `;
 
     document.head.appendChild(style);
@@ -281,15 +425,16 @@
     );
 
     banner.innerHTML = `
+
       <h2 id="d2y-cookie-title">
         🍪 We value your privacy
       </h2>
 
       <p>
         We use optional cookies to understand how our
-        website is used and improve our advertising.
+        website is used and improve our advertising<br><br>
         You can accept, reject or manage your preferences
-        at any time.
+        at any time
       </p>
 
       <div class="d2y-cookie-actions">
@@ -314,37 +459,53 @@
       <div id="d2y-cookie-preferences" hidden>
 
         <div class="d2y-cookie-option">
+
           <div>
+
             <strong>Essential storage</strong>
+
             <small>
-              Remembers your privacy preferences.
+              Remembers your privacy preferences
             </small>
+
           </div>
+
           <span>Always active</span>
+
         </div>
 
         <label class="d2y-cookie-option">
+
           <span>
+
             <strong>Analytics</strong>
+
             <small>
-              Helps us understand website usage.
+              Helps us understand website usage
             </small>
+
           </span>
 
           <input type="checkbox"
                  id="d2y-analytics-consent">
+
         </label>
 
         <label class="d2y-cookie-option">
+
           <span>
+
             <strong>Marketing</strong>
+
             <small>
-              Helps measure and personalise advertising.
+              Helps measure and personalise advertising
             </small>
+
           </span>
 
           <input type="checkbox"
                  id="d2y-marketing-consent">
+
         </label>
 
         <button type="button" id="d2y-cookie-save">
@@ -352,6 +513,7 @@
         </button>
 
       </div>
+
     `;
 
     document.body.appendChild(banner);
@@ -359,7 +521,9 @@
     const settings = document.createElement("button");
 
     settings.id = "d2y-cookie-settings";
+
     settings.type = "button";
+
     settings.textContent = "Cookie Settings";
 
     document.body.appendChild(settings);
@@ -381,79 +545,95 @@
     );
 
     function loadPreferences() {
-      const current = readConsent();
 
-      analytics.checked = current
-        ? current.analytics
-        : false;
+      analytics.checked = currentConsent.analytics;
 
-      marketing.checked = current
-        ? current.marketing
-        : false;
+      marketing.checked = currentConsent.marketing;
+
     }
 
     function showPreferences(show) {
+
       preferences.hidden = !show;
 
       manage.setAttribute(
         "aria-expanded",
         String(show)
       );
+
     }
 
     document.getElementById("d2y-cookie-accept")
       .addEventListener("click", function () {
+
         saveConsent(true, true);
+
       });
 
     document.getElementById("d2y-cookie-reject")
       .addEventListener("click", function () {
+
         saveConsent(false, false);
+
       });
 
     manage.addEventListener("click", function () {
+
       if (preferences.hidden) {
+
         loadPreferences();
+
         showPreferences(true);
+
       } else {
+
         showPreferences(false);
+
       }
+
     });
 
     document.getElementById("d2y-cookie-save")
       .addEventListener("click", function () {
+
         saveConsent(
           analytics.checked,
           marketing.checked
         );
+
       });
 
     settings.addEventListener("click", function () {
+
       loadPreferences();
+
       banner.hidden = false;
+
       settings.hidden = true;
+
       showPreferences(true);
+
       manage.focus();
+
     });
 
-    const current = readConsent();
+    banner.hidden = Boolean(saved);
 
-    banner.hidden = Boolean(current);
-    settings.hidden = !current;
+    settings.hidden = !saved;
 
-    removeCookies(
-      current ? current.analytics : false,
-      current ? current.marketing : false
-    );
   }
 
   if (document.readyState === "loading") {
+
     document.addEventListener(
       "DOMContentLoaded",
       initialiseBanner
     );
+
   } else {
+
     initialiseBanner();
+
   }
 
 })();
