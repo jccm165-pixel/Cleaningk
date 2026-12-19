@@ -4,6 +4,11 @@
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101110">
+
+<!-- COOKIE CONSENT -->
+
+<script src="consent.js"></script>
 
 <!-- PERFORMANCE OPTIMISATION -->
 
@@ -13,23 +18,11 @@
       type="image/webp"
       fetchpriority="high">
 
-<!-- GOOGLE ANALYTICS -->
-
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-P9PRKTDWB5"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){
-    dataLayer.push(arguments);
-  }
-  gtag('js', new Date());
-  gtag('config', 'G-P9PRKTDWB5');
-</script>
-
 <!-- SEO -->
 
 <title>Car Valeting &amp; Detailing Gift Cards Dublin | D2Y Detailing</title>
 
-<meta name="description" content="Give the gift of a freshly detailed car. Personalised digital car valeting and detailing gift cards in Dublin from €70. Choose your gift and buy online">
+<meta name="description" content="Give the gift of a freshly detailed car with personalised digital car valeting and detailing gift cards in Dublin from €70, choose your gift and buy online">
 
 <link rel="canonical" href="https://d2y.ie/gift-cards.html">
 
@@ -578,6 +571,27 @@ footer p{
   margin:0 auto;
 }
 
+footer .privacy-link{
+  display:inline-block;
+  margin-top:12px;
+  color:var(--green);
+  font-size:12px;
+  font-weight:600;
+  text-decoration:none;
+  transition:color .25s;
+}
+
+footer .privacy-link:hover{
+  color:#fff;
+  text-decoration:underline;
+}
+
+footer .privacy-link:focus-visible{
+  outline:2px solid var(--green);
+  outline-offset:4px;
+  border-radius:3px;
+}
+
 /* WHATSAPP WIDGET */
 
 .d2y-whatsapp-widget{
@@ -794,6 +808,10 @@ summary:focus-visible{
   }
 
   footer p{
+    font-size:11px;
+  }
+
+  footer .privacy-link{
     font-size:11px;
   }
 
@@ -1357,7 +1375,7 @@ summary:focus-visible{
 
   <a
     id="gift-help-whatsapp"
-    href="https://wa.me/353894999346?text=Hi%21%20I%27m%20interested%20in%20a%20D2Y%20Detailing%20gift%20card.%20Could%20you%20help%20me%20choose%3F"
+    href="https://wa.me/353894999346?text=Hi%21%20I%27m%20interested%20in%20a%20D2Y%20Detailing%20gift%20card%2C%20could%20you%20help%20me%20choose%3F"
     target="_blank"
     rel="noopener noreferrer">
 
@@ -1381,11 +1399,17 @@ summary:focus-visible{
 
   <p>
 
-    © 2026 D2Y Detailing. All rights reserved<br>
+    © 2026 D2Y Detailing · All rights reserved<br>
 
     Mobile Valeting &amp; Detailing · Dublin, Ireland
 
   </p>
+
+  <a class="privacy-link" href="privacy.html">
+
+    Privacy &amp; Cookie Policy
+
+  </a>
 
 </footer>
 
@@ -1427,16 +1451,31 @@ summary:focus-visible{
 
 "use strict";
 
-/* GOOGLE ANALYTICS */
+/* GOOGLE ANALYTICS WITH CONSENT */
 
 function track(name,parameters={}){
 
-  if(typeof gtag==="function"){
+  if(typeof window.d2yTrackAnalytics==="function"){
 
-    gtag("event",name,{
+    window.d2yTrackAnalytics(name,{
+
       page_section:"gift_cards",
+
       ...parameters
+
     });
+
+  }
+
+}
+
+/* GOOGLE ADS WITH CONSENT */
+
+function trackConversion(label,parameters={}){
+
+  if(typeof window.d2yTrackConversion==="function"){
+
+    window.d2yTrackConversion(label,parameters);
 
   }
 
@@ -1464,13 +1503,52 @@ const giftItems=Array.from(giftButtons).map(button=>({
 
 /* VIEW GIFT CARD COLLECTION */
 
-track("view_item_list",{
+let giftListTracked=false;
 
-  item_list_id:"d2y_gift_cards",
+function trackGiftList(){
 
-  item_list_name:"D2Y Gift Cards",
+  if(giftListTracked){
 
-  items:giftItems
+    return;
+
+  }
+
+  if(
+    typeof window.d2yHasConsent!=="function" ||
+    !window.d2yHasConsent("analytics")
+  ){
+
+    return;
+
+  }
+
+  if(typeof window.d2yTrackAnalytics!=="function"){
+
+    return;
+
+  }
+
+  track("view_item_list",{
+
+    item_list_id:"d2y_gift_cards",
+
+    item_list_name:"D2Y Gift Cards",
+
+    items:giftItems
+
+  });
+
+  giftListTracked=true;
+
+}
+
+trackGiftList();
+
+/* TRACK COLLECTION AFTER ANALYTICS CONSENT */
+
+document.addEventListener("click",()=>{
+
+  setTimeout(trackGiftList,100);
 
 });
 
@@ -1579,6 +1657,14 @@ document.getElementById("gift-help-whatsapp")
 
     });
 
+    trackConversion(
+
+      "A_99CLH5us8dEMnxzrlF",
+
+      {}
+
+    );
+
   });
 
 /* WHATSAPP FLOATING GREETING */
@@ -1646,6 +1732,14 @@ whatsappButton.addEventListener("click",()=>{
     contact_method:"whatsapp"
 
   });
+
+  trackConversion(
+
+    "A_99CLH5us8dEMnxzrlF",
+
+    {}
+
+  );
 
 });
 
