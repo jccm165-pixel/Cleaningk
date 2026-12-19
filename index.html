@@ -1,28 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IE">
 <head>
-
-<!-- Google Analytics · D2Y Detailing -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-P9PRKTDWB5"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag() { dataLayer.push(arguments); }
-  gtag('js', new Date());
-  gtag('config', 'G-P9PRKTDWB5');
-</script>
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- COOKIE CONSENT -->
+
+<script src="consent.js"></script>
 
 <!-- SEO -->
 
 <title>Mobile Car Valeting &amp; Detailing Dublin | D2Y Detailing</title>
 
-<meta name="description" content="Professional mobile car valeting and detailing in Dublin. Full valets, paint correction and ceramic coating at your home or workplace. Book online today.">
+<meta name="description" content="Professional mobile car valeting and detailing in Dublin with full valets, paint correction and ceramic coating at your home or workplace">
 
 <link rel="canonical" href="https://d2y.ie/">
 
 <meta name="robots" content="index, follow">
+<meta name="theme-color" content="#050505">
 
 <!-- OPEN GRAPH -->
 
@@ -30,7 +26,7 @@
 <meta property="og:locale" content="en_IE">
 <meta property="og:site_name" content="D2Y Detailing">
 <meta property="og:title" content="Mobile Car Valeting &amp; Detailing Dublin | D2Y Detailing">
-<meta property="og:description" content="Premium mobile car care delivered directly to your home or workplace across Dublin.">
+<meta property="og:description" content="Premium mobile car care delivered directly to your home or workplace across Dublin">
 <meta property="og:url" content="https://d2y.ie/">
 
 <!-- STRUCTURED DATA -->
@@ -44,7 +40,7 @@
   "alternateName": "Direct2You Detailing",
   "url": "https://d2y.ie/",
   "telephone": "+353894999346",
-  "description": "Professional mobile car valeting and detailing services across Dublin, Ireland, delivered directly to your home or workplace.",
+  "description": "Professional mobile car valeting and detailing services across Dublin, Ireland, delivered directly to your home or workplace",
   "areaServed": {
     "@type": "AdministrativeArea",
     "name": "Dublin, Ireland"
@@ -79,7 +75,7 @@
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "One-Step Paint Correction"
+          "name": "One Step Paint Correction"
         }
       },
       {
@@ -623,6 +619,26 @@ footer p{
   margin:0 auto;
 }
 
+footer .privacy-link{
+  display:inline-block;
+  margin-top:12px;
+  padding:5px 0;
+  color:var(--green);
+  font-size:12px;
+  text-decoration:none;
+  transition:color .2s;
+}
+
+footer .privacy-link:hover{
+  color:#fff;
+  text-decoration:underline;
+}
+
+footer .privacy-link:focus-visible{
+  outline:2px solid var(--green);
+  outline-offset:4px;
+}
+
 /* WHATSAPP CONTAINER */
 
 .whatsapp-widget{
@@ -633,6 +649,7 @@ footer p{
   display:flex;
   align-items:center;
   gap:12px;
+  pointer-events:none;
 }
 
 /* WHATSAPP FLOATING BUTTON */
@@ -652,6 +669,7 @@ footer p{
   box-shadow:0 4px 18px rgba(37,211,102,.35);
   transition:transform .25s, background .25s;
   animation:whatsappPulse 9s infinite;
+  pointer-events:auto;
 }
 
 .whatsapp-float svg{
@@ -788,6 +806,10 @@ footer p{
     font-size:11px;
   }
 
+  footer .privacy-link{
+    font-size:11px;
+  }
+
 }
 
 /* ACCESSIBILITY */
@@ -816,7 +838,7 @@ footer p{
 
   <div class="brand">Direct<span>2</span>You</div>
 
-  <nav>
+  <nav aria-label="Main navigation">
     <a href="index.html">Home</a>
     <a href="services.html">Services</a>
     <a href="gift-cards.html">Gift Cards</a>
@@ -861,14 +883,22 @@ footer p{
     </h2>
 
     <p style="color:white; font-size:19px; font-weight:800; margin:18px 0;">
-      Premium car care, delivered to your doorstep.
+      Premium car care, delivered to your doorstep
     </p>
 
-    <a class="btn main-cta pulse" href="services.html">
+    <a
+      class="btn main-cta pulse"
+      id="services-button"
+      href="services.html"
+    >
       View Services &amp; Prices
     </a>
 
-    <a class="btn-outline gift-card-link" href="gift-cards.html">
+    <a
+      class="btn-outline gift-card-link"
+      id="gift-card-button"
+      href="gift-cards.html"
+    >
       Buy a Gift Card
     </a>
 
@@ -887,9 +917,13 @@ footer p{
   </div>
 
   <p>
-    © 2026 D2Y Detailing. All rights reserved.<br>
-    Mobile Valeting &amp; Detailing · Dublin, Ireland.
+    © 2026 D2Y Detailing. All rights reserved<br>
+    Mobile Valeting &amp; Detailing · Dublin, Ireland
   </p>
+
+  <a class="privacy-link" href="privacy.html">
+    Privacy &amp; Cookie Policy
+  </a>
 
 </footer>
 
@@ -908,7 +942,7 @@ footer p{
   <a
     class="whatsapp-float"
     id="whatsapp-button"
-    href="https://wa.me/353894999346?text=Hi%21%20I%27m%20interested%20in%20booking%20a%20car%20valeting%20or%20detailing%20service%20with%20D2Y%20Detailing."
+    href="https://wa.me/353894999346?text=Hi%21%20I%27m%20interested%20in%20booking%20a%20car%20valeting%20or%20detailing%20service%20with%20D2Y%20Detailing"
     target="_blank"
     rel="noopener noreferrer"
     aria-label="Chat with D2Y Detailing on WhatsApp"
@@ -916,7 +950,7 @@ footer p{
 
     <svg viewBox="0 0 24 24" aria-hidden="true">
 
-      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.447-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.075-.149-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51-.173-.008-.372-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.693.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.414-.074-.124-.272-.198-.57-.347M12.05 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.255c.001-5.45 4.436-9.884 9.888-9.884a9.82 9.82 0 0 1 7.021 2.91 9.825 9.825 0 0 1 2.893 7.025c-.003 5.45-4.437 9.884-9.888 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.688 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.485-8.413z"/>
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.447-.52.149-.174.198-.298.297-.497.099-.198.05-.372-.025-.521-.075-.149-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51-.173-.008-.372-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.693.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.414-.074-.124-.272-.198-.57-.347M12.05 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.255c.001-5.45 4.436-9.884 9.888-9.884a9.82 9.82 0 0 1 7.021 2.91 9.825 9.825 0 0 1 2.893 7.025c-.003 5.45-4.437 9.884-9.888 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.688 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.485-8.413z"/>
 
     </svg>
 
@@ -955,13 +989,68 @@ document.addEventListener("visibilitychange", () => {
   if(!document.hidden) iniciarVideo();
 });
 
-/* WHATSAPP MESSAGE AND ANALYTICS */
+/* CONSENT BASED ANALYTICS */
+
+function trackAnalytics(eventName, parameters){
+
+  if(typeof window.d2yTrackAnalytics === "function"){
+
+    window.d2yTrackAnalytics(eventName, parameters);
+
+  }
+
+}
+
+/* CONSENT BASED GOOGLE ADS CONVERSIONS */
+
+function trackConversion(label, parameters){
+
+  if(typeof window.d2yTrackConversion === "function"){
+
+    window.d2yTrackConversion(label, parameters);
+
+  }
+
+}
+
+/* SERVICES BUTTON TRACKING */
+
+document.getElementById("services-button")
+  .addEventListener("click", () => {
+
+    trackAnalytics("services_click", {
+
+      event_category:"navigation",
+      event_label:"homepage",
+      button_location:"hero"
+
+    });
+
+  });
+
+/* GIFT CARD BUTTON TRACKING */
+
+document.getElementById("gift-card-button")
+  .addEventListener("click", () => {
+
+    trackAnalytics("gift_cards_click", {
+
+      event_category:"navigation",
+      event_label:"homepage",
+      button_location:"hero"
+
+    });
+
+  });
+
+/* WHATSAPP MESSAGE */
 
 const whatsappMessage = document.getElementById("whatsapp-message");
 
 const whatsappButton = document.getElementById("whatsapp-button");
 
 let whatsappMessageTimer;
+let whatsappInitialTimer;
 
 function showWhatsappMessage(){
 
@@ -981,7 +1070,10 @@ function showWhatsappMessage(){
 
 window.addEventListener("load", () => {
 
-  setTimeout(showWhatsappMessage, 3000);
+  whatsappInitialTimer = setTimeout(
+    showWhatsappMessage,
+    3000
+  );
 
 });
 
@@ -1006,20 +1098,20 @@ whatsappButton.addEventListener("click", () => {
   whatsappMessage.classList.remove("show");
 
   clearTimeout(whatsappMessageTimer);
+  clearTimeout(whatsappInitialTimer);
 
-  if(typeof gtag === "function"){
+  trackAnalytics("whatsapp_click", {
 
-    gtag("event", "whatsapp_click", {
+    event_category:"contact",
+    event_label:"homepage",
+    contact_method:"whatsapp"
 
-      event_category:"contact",
+  });
 
-      event_label:"homepage",
-
-      contact_method:"whatsapp"
-
-    });
-
-  }
+  trackConversion(
+    "A_99CLH5us8dEMnxzrlF",
+    {}
+  );
 
 });
 
