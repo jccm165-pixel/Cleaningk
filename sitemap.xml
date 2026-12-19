@@ -1,24 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
     <loc>https://d2y.ie/</loc>
   </url>
+
   <url>
     <loc>https://d2y.ie/services.html</loc>
   </url>
+
   <url>
     <loc>https://d2y.ie/about.html</loc>
   </url>
+
   <url>
     <loc>https://d2y.ie/why.html</loc>
   </url>
+
   <url>
     <loc>https://d2y.ie/gallery.html</loc>
   </url>
+
   <url>
     <loc>https://d2y.ie/contact.html</loc>
   </url>
+
   <url>
     <loc>https://d2y.ie/gift-cards.html</loc>
   </url>
+
+  <url>
+    <loc>https://d2y.ie/privacy.html</loc>
+  </url>
+
 </urlset>
